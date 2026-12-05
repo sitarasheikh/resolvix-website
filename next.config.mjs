@@ -1,0 +1,23 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  trailingSlash: false,          // URLs stay exactly like the live site: /about (no trailing slash)
+  poweredByHeader: false,
+  reactStrictMode: true,
+  async redirects() {
+    return [
+      // www -> non-www (301)
+      { source: '/:path*', has: [{ type: 'host', value: 'www.resolvix-ai.com' }], destination: 'https://resolvix-ai.com/:path*', permanent: true },
+    ];
+  },
+  async headers() {
+    return [
+      { source: '/images/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
+      { source: '/:path*', headers: [
+        { key: 'X-Content-Type-Options', value: 'nosniff' },
+        { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+        { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+      ] },
+    ];
+  },
+};
+export default nextConfig;
