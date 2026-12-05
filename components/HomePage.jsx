@@ -88,7 +88,7 @@ export default function HomePage() {
               <Link className="btn btn-grad btn-lg" href="/contact#booking">Book a Free Strategy Call <Icon name="arrow" /></Link>
               <Link className="btn btn-ghost btn-lg" href="/our-services">Explore Our Solutions</Link>
             </div>
-            <div className="hero-trust"><span><Icon name="clock" />24/7 Available</span><span><Icon name="hub" />All Channels Covered</span><span><Icon name="bolt" />Live Under 7 days </span></div>
+            <div className="hero-trust"><span><Icon name="clock" />24/7 Available</span><span><Icon name="hub" />All Channels Covered</span><span><Icon name="bolt" />Live In Under 30 Days</span></div>
           </div>
           <DashboardScene />
         </div>

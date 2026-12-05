@@ -5,8 +5,8 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
-      // www -> non-www (301)
-      { source: '/:path*', has: [{ type: 'host', value: 'www.resolvix-ai.com' }], destination: 'https://resolvix-ai.com/:path*', permanent: true },
+      // non-www -> www (permanent). Production domain is www.resolvix-ai.com
+      { source: '/:path*', has: [{ type: 'host', value: 'resolvix-ai.com' }], destination: 'https://www.resolvix-ai.com/:path*', permanent: true },
     ];
   },
   async headers() {
