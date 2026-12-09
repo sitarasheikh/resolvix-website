@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 
-/** Lead / contact form. Posts to /api/contact (Vercel function) which forwards to your GoHighLevel webhook. */
+/** Lead / contact form. Posts to /api/contact (Vercel function) which saves the contact and enquiry directly in Supabase. */
 export default function LeadForm({ name, heading, fields, button }) {
   const [state, setState] = useState({ s: 'idle', msg: '' });
   async function onSubmit(e) {

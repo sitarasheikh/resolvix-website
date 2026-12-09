@@ -1,0 +1,2 @@
+import { requireAdmin, logAdminActivity } from '@/lib/admin-auth';
+export async function DELETE(request,{params}){const ctx=await requireAdmin();if(ctx.response)return ctx.response;const {id}=await params;const {error}=await ctx.db.from('blocked_times').delete().eq('id',id);if(error)return Response.json({error:'Could not remove blocked time.'},{status:400});await logAdminActivity(ctx.db,ctx.admin,'blocked_time.deleted','blocked_time',id);return Response.json({ok:true});}

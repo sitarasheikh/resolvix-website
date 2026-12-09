@@ -1,8 +1,8 @@
 {
  "/about": {
   "path": "/about",
-  "title": "Building Smarter Business Systems With AI, Automation",
-  "description": "About Resolvix AI: an AI, automation and digital growth company helping service businesses simplify operations with AI, GoHighLevel, digital marketing and SEO.",
+  "title": "About Resolvix AI | AI Automation Consultant & Agency",
+  "description": "About Resolvix AI: an AI automation agency combining business strategy with AI software engineering, GoHighLevel CRM setup and lead follow-up systems.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -15,12 +15,12 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Building Smarter Digital Systems for Modern Businesses",
+     "html": "AI Automation Consultant Building Smarter Digital Systems for Modern Businesses",
      "cls": ""
     },
     {
      "t": "p",
-     "html": "Resolvix AI helps businesses simplify operations, automate repetitive work, and improve customer engagement through AI, automation, software, GoHighLevel, digital marketing, and SEO.",
+     "html": "Resolvix AI is an AI automation agency that helps businesses simplify operations, automate repetitive work, and improve customer engagement through AI, automation, software, GoHighLevel, digital marketing, and SEO.",
      "cls": "page-hero__text"
     },
     {
@@ -440,6 +440,39 @@
       ]
      }
     ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "About Resolvix AI FAQs",
+      "kicker": "Questions",
+      "sub": "Quick answers about who we are and how we work."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Is Resolvix AI an AI automation agency?",
+        "a": "Yes. Resolvix AI is an AI automation agency that builds AI receptionists, CRM automation, lead follow-up and appointment booking systems for service businesses. You can see the full range on our <a href=\"/our-services\">services page</a>."
+       },
+       {
+        "q": "Can I hire Resolvix AI as an AI automation consultant for my small business?",
+        "a": "Yes. We work with small and growing businesses as an AI automation consultant: we review how enquiries currently arrive and get followed up, recommend the simplest practical system and then build and test it. <a href=\"/contact#booking\">Book a free strategy call</a> to start."
+       },
+       {
+        "q": "Can I hire a GoHighLevel expert for CRM setup and workflow automation?",
+        "a": "Yes. We set up GoHighLevel CRM pipelines, workflows, forms and calendars, and connect them with tools such as n8n and Make. Read more on our <a href=\"/crm-automation\">CRM and workflow automation</a> page."
+       },
+       {
+        "q": "Which businesses do you build lead capture and follow-up systems for?",
+        "a": "Mainly service businesses that depend on enquiries and appointments, such as <a href=\"/real-estate-ai-automation\">real estate agencies</a>, <a href=\"/dental-clinics\">dental clinics</a>, <a href=\"/home-services\">home service companies</a> and <a href=\"/gyms-and-fitness\">gyms</a>."
+       }
+      ]
+     }
+    ]
    }
   ],
   "cta": {
@@ -449,10 +482,136 @@
  },
  "/blog": {
   "path": "/blog",
-  "title": "Blog | Resolvix AI",
-  "description": "Practical guides from Resolvix AI on AI automation, GoHighLevel, local SEO and lead follow-up for service businesses.",
+  "title": "AI Automation Blog & Guides | Resolvix AI",
+  "description": "Practical guides on AI receptionists, AI automation, CRM and workflow automation, lead follow-up, WhatsApp automation and SEO for service businesses.",
   "ogType": "website",
-  "jsonld": [],
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Resolvix AI Blog",
+    "url": "https://www.resolvix-ai.com/blog",
+    "description": "Practical guides on AI receptionists, AI automation, CRM and workflow automation, lead follow-up, WhatsApp automation and SEO for service businesses.",
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "blogPost": [
+     {
+      "@type": "BlogPosting",
+      "headline": "How AI Automation Helps Small Businesses Respond to Leads Faster",
+      "url": "https://www.resolvix-ai.com/post/ai-automation-for-small-business",
+      "datePublished": "2026-11-27"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "How an AI Receptionist Can Support Dental Clinics",
+      "url": "https://www.resolvix-ai.com/post/ai-receptionist-for-dental-clinics",
+      "datePublished": "2026-11-27"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Local SEO Basics for Service-Based Businesses",
+      "url": "https://www.resolvix-ai.com/post/local-seo-basics-for-service-businesses",
+      "datePublished": "2026-11-27"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Why Missed Calls Cost Home Service Businesses Jobs",
+      "url": "https://www.resolvix-ai.com/post/missed-calls-home-service-businesses",
+      "datePublished": "2026-11-27"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Lead Follow-Up Tips for Real Estate Agents",
+      "url": "https://www.resolvix-ai.com/post/real-estate-lead-follow-up",
+      "datePublished": "2026-11-27"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "What Is GoHighLevel and How Can It Support Your Business?",
+      "url": "https://www.resolvix-ai.com/post/what-is-gohighlevel",
+      "datePublished": "2026-11-27"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "AI Receptionist for Small Business: What It Does and How to Choose One",
+      "url": "https://www.resolvix-ai.com/post/ai-receptionist-for-small-business",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "24/7 AI Answering Service vs Traditional Answering Service",
+      "url": "https://www.resolvix-ai.com/post/ai-answering-service-vs-traditional",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "How to Respond to Leads in Under 60 Seconds (Without Sitting at Your Phone)",
+      "url": "https://www.resolvix-ai.com/post/respond-to-leads-in-under-60-seconds",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "WhatsApp, Instagram and Facebook Messenger AI Automation: A Practical Guide",
+      "url": "https://www.resolvix-ai.com/post/whatsapp-instagram-facebook-ai-automation",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "AI Receptionist for Law Firms: Client Intake and Appointment Scheduling",
+      "url": "https://www.resolvix-ai.com/post/ai-receptionist-for-law-firms",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "AI for Car Dealerships: Faster Lead Follow-Up and More Test Drives Booked",
+      "url": "https://www.resolvix-ai.com/post/ai-for-car-dealerships-lead-follow-up",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Gym Lead Follow-Up Automation: How to Turn Trial Enquiries Into Members",
+      "url": "https://www.resolvix-ai.com/post/gym-lead-follow-up-automation",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "n8n vs Make vs Zapier: Which Workflow Automation Tool Should You Choose?",
+      "url": "https://www.resolvix-ai.com/post/n8n-vs-make-vs-zapier",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "GoHighLevel CRM Setup Guide: Pipelines, Workflows and Mistakes to Avoid",
+      "url": "https://www.resolvix-ai.com/post/gohighlevel-crm-setup-guide",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "B2B Lead Generation With Apollo and Instantly: A Step-by-Step Outbound System",
+      "url": "https://www.resolvix-ai.com/post/b2b-lead-generation-apollo-instantly",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Technical SEO Audit Checklist for Small Business Websites",
+      "url": "https://www.resolvix-ai.com/post/technical-seo-audit-checklist",
+      "datePublished": "2026-12-07"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "How to Choose an AI Automation Agency for Your Small Business",
+      "url": "https://www.resolvix-ai.com/post/how-to-choose-an-ai-automation-agency",
+      "datePublished": "2026-12-07"
+     }
+    ]
+   }
+  ],
   "hero": {
    "center": true,
    "blocks": [
@@ -468,7 +627,7 @@
     },
     {
      "t": "p",
-     "html": "Practical guides for service businesses on AI automation, GoHighLevel, local SEO and lead follow-up.",
+     "html": "Practical guides for service businesses on the AI receptionist, AI automation, CRM and workflow automation, lead follow-up and SEO.",
      "cls": "page-hero__text"
     }
    ]
@@ -479,10 +638,137 @@
     "theme": "",
     "blocks": [
      {
+      "t": "head",
+      "kicker": "Latest Articles",
+      "title": "Guides on AI Automation, Lead Follow-Up and SEO",
+      "sub": "Practical, plain-language advice for service businesses.",
+      "left": false
+     },
+     {
       "t": "cards",
       "cols": 3,
       "kind": "plain",
       "items": [
+       {
+        "kicker": "AI Receptionist",
+        "title": "AI Receptionist for Small Business: What It Does and How to Choose One",
+        "text": "What an AI receptionist can and cannot do for a small business, how it is set up and what to look for before you choose one.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/ai-receptionist-for-small-business"
+        }
+       },
+       {
+        "kicker": "Voice AI",
+        "title": "24/7 AI Answering Service vs Traditional Answering Service",
+        "text": "How an AI answering service differs from a traditional human service, where each one is strongest and when to combine them.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/ai-answering-service-vs-traditional"
+        }
+       },
+       {
+        "kicker": "Lead Follow-Up",
+        "title": "How to Respond to Leads in Under 60 Seconds (Without Sitting at Your Phone)",
+        "text": "A practical guide to instant lead response: auto-replies, missed call text back, routing and qualification that run without you.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/respond-to-leads-in-under-60-seconds"
+        }
+       },
+       {
+        "kicker": "Conversational AI",
+        "title": "WhatsApp, Instagram and Facebook Messenger AI Automation: A Practical Guide",
+        "text": "How to automate replies, qualification and booking across WhatsApp, Instagram DMs and Facebook Messenger, and which platform rules to respect.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/whatsapp-instagram-facebook-ai-automation"
+        }
+       },
+       {
+        "kicker": "Law Firms",
+        "title": "AI Receptionist for Law Firms: Client Intake and Appointment Scheduling",
+        "text": "How law firms can use an AI receptionist for intake and scheduling while protecting confidentiality and keeping lawyers in control.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/ai-receptionist-for-law-firms"
+        }
+       },
+       {
+        "kicker": "Auto Dealerships",
+        "title": "AI for Car Dealerships: Faster Lead Follow-Up and More Test Drives Booked",
+        "text": "How car dealerships can use AI to answer enquiries fast, qualify buyers, book test drives and follow up automatically.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/ai-for-car-dealerships-lead-follow-up"
+        }
+       },
+       {
+        "kicker": "Gyms & Fitness",
+        "title": "Gym Lead Follow-Up Automation: How to Turn Trial Enquiries Into Members",
+        "text": "A practical follow-up system for gyms and studios: instant replies, free trial booking, reminders, no-show recovery and re-engagement.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/gym-lead-follow-up-automation"
+        }
+       },
+       {
+        "kicker": "Workflow Automation",
+        "title": "n8n vs Make vs Zapier: Which Workflow Automation Tool Should You Choose?",
+        "text": "A plain-language comparison of n8n, Make and Zapier to help you pick the right workflow automation tool for your business.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/n8n-vs-make-vs-zapier"
+        }
+       },
+       {
+        "kicker": "GoHighLevel",
+        "title": "GoHighLevel CRM Setup Guide: Pipelines, Workflows and Mistakes to Avoid",
+        "text": "How to set up GoHighLevel properly: pipeline stages, fields, calendars, workflows, snapshots and common setup mistakes.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/gohighlevel-crm-setup-guide"
+        }
+       },
+       {
+        "kicker": "Lead Generation",
+        "title": "B2B Lead Generation With Apollo and Instantly: A Step-by-Step Outbound System",
+        "text": "A practical outline of an outbound B2B lead generation system using Apollo, Instantly and a CRM, including compliance basics.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/b2b-lead-generation-apollo-instantly"
+        }
+       },
+       {
+        "kicker": "SEO",
+        "title": "Technical SEO Audit Checklist for Small Business Websites",
+        "text": "A step-by-step technical SEO audit checklist covering crawling, indexing, page speed, mobile, headings, structured data and links.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/technical-seo-audit-checklist"
+        }
+       },
+       {
+        "kicker": "AI Automation",
+        "title": "How to Choose an AI Automation Agency for Your Small Business",
+        "text": "Questions to ask, red flags to watch for and a safe way to start when hiring an AI automation agency or consultant.",
+        "more": [],
+        "link": {
+         "label": "Read article →",
+         "href": "/post/how-to-choose-an-ai-automation-agency"
+        }
+       },
        {
         "kicker": "AI Automation",
         "title": "How AI Automation Helps Small Businesses Respond to Leads Faster",
@@ -555,8 +841,8 @@
  },
  "/contact": {
   "path": "/contact",
-  "title": "Let's Start a Conversation / Resolvix-ai",
-  "description": "Contact Resolvix AI: call, WhatsApp or email our team, or book a free 30-minute strategy call about AI automation, GoHighLevel and digital marketing.",
+  "title": "Contact Resolvix AI | Book a Free AI Strategy Call",
+  "description": "Contact Resolvix AI, an AI automation agency. Book a free AI strategy call or automation review by phone, WhatsApp, email or the contact form.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -569,7 +855,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Let's Start a Conversation",
+     "html": "Contact Resolvix AI: Let’s Start a Conversation",
      "cls": ""
     },
     {
@@ -828,6 +1114,35 @@
       "t": "calendar"
      }
     ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "Contact FAQs",
+      "kicker": "Questions",
+      "sub": "Quick answers before you get in touch."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How do I book a free AI strategy call?",
+        "a": "Use the booking calendar on this page to pick a time. On the call we look at how enquiries currently reach you and get followed up, and recommend the simplest automation to improve it. It works as a free automation audit with no obligation, so you can request an automation quote afterwards if you want to proceed."
+       },
+       {
+        "q": "What is Resolvix AI pricing, and how much does it cost?",
+        "a": "Pricing depends on the channels, volume and integrations you need, so we scope it after the strategy call and give a clear quote with no hidden fees."
+       },
+       {
+        "q": "What can you automate for my business?",
+        "a": "Common projects include an <a href=\"/ai-receptionist\">AI receptionist</a>, <a href=\"/lead-generation\">lead generation</a>, <a href=\"/crm-automation\">CRM and workflow automation</a> and the complete <a href=\"/lead-to-appointment-system\">lead-to-appointment system</a>."
+       }
+      ]
+     }
+    ]
    }
   ],
   "cta": {
@@ -837,8 +1152,8 @@
  },
  "/dental-clinics": {
   "path": "/dental-clinics",
-  "title": "AI Receptionist for Dental Clinics | Appointment Booking | Resolvix AI",
-  "description": "AI receptionist for dental clinics: answer patient questions, qualify requests and automate appointment booking, reminders and follow-ups with GoHighLevel.",
+  "title": "AI Receptionist for Dental Clinics | Resolvix AI",
+  "description": "AI receptionist for dental clinics: answer patient questions 24/7, automate appointment booking, reminders and follow-ups, and reduce missed calls.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -847,7 +1162,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "AI Receptionist Appointment & Booking",
+     "html": "AI Receptionist for Dental Clinics: Appointment Booking & Follow-Up",
      "cls": ""
     },
     {
@@ -1092,17 +1407,58 @@
       ]
      }
     ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "Dental Clinic AI Receptionist FAQs",
+      "kicker": "Questions",
+      "sub": "Common questions from dental practices."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Can an AI receptionist replace my front desk team?",
+        "a": "No, it supports them. It handles repetitive enquiries and booking requests, especially outside office hours, while your team looks after patients in the clinic and anything complex. Dental clinic automation is there to support your staff, not replace them."
+       },
+       {
+        "q": "Does the AI receptionist give medical advice?",
+        "a": "No. It shares information you approve, such as services, opening hours and how to book, and passes clinical questions to your team."
+       },
+       {
+        "q": "How does automated appointment booking work for a dental clinic?",
+        "a": "The AI asks what the patient needs, offers available times from your calendar, confirms the booking and sends reminders. New and existing patients can book by phone, chat or message. Automated dental appointment reminders and patient follow-up automation keep the schedule full."
+       },
+       {
+        "q": "Can it reduce missed calls and no-shows?",
+        "a": "Missed callers receive an instant text with a way to book, and automated reminders help patients remember their visits. Results vary by clinic, so we do not promise specific numbers. Dental missed call text back is one of the quickest wins."
+       },
+       {
+        "q": "How is patient privacy handled?",
+        "a": "We configure the system to collect only the information you need, keep it in your CRM with the access controls you choose and avoid discussing sensitive health details in chat. Please check your local healthcare privacy rules and review the setup with us before launch."
+       }
+      ]
+     }
+    ]
    }
   ],
   "cta": {
    "text": "If you want to capture leads more consistently, follow up faster or reduce repetitive manual work, I would be happy to learn about your business and discuss a practical first step."
   },
-  "crumb": "Dental Clinics"
+  "crumb": "Dental Clinics",
+  "service": {
+   "name": "AI Receptionist for Dental Clinics",
+   "type": "AI receptionist"
+  }
  },
  "/gyms-and-fitness": {
   "path": "/gyms-and-fitness",
-  "title": "AI Membership & Free Trial Automation for Gyms | Resolvix AI",
-  "description": "AI automation for gyms and fitness studios: answer membership questions, qualify prospects, book free trials and follow up automatically.",
+  "title": "Gym Lead Automation & Membership Follow-Up | Resolvix AI",
+  "description": "Gym lead automation for gyms and fitness studios: answer membership questions, book free trials, follow up trial no-shows and re-engage old leads automatically.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -1111,7 +1467,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Turn Fitness Enquiries Into Members — Automatically",
+     "html": "Gym Lead Automation: Turn Fitness Enquiries Into Members",
      "cls": ""
     },
     {
@@ -1297,9 +1653,85 @@
      {
       "t": "head",
       "kicker": "How The Automation Works",
-      "title": "From First Enquiry to Booked Job",
-      "sub": "The AI receptionist can communicate with patients, answer supported questions, collect appointment information, and guide them toward booking.",
+      "title": "From First Enquiry to Booked Free Trial",
+      "sub": "An AI assistant answers membership questions, collects details, books trial sessions and follows up so more enquiries become members.",
       "left": false
+     },
+     {
+      "t": "cards",
+      "cols": 3,
+      "kind": "step",
+      "items": [
+       {
+        "num": "1",
+        "title": "Enquiry Received",
+        "text": "Website forms, Instagram and Facebook messages, WhatsApp and calls are captured in one place.",
+        "more": []
+       },
+       {
+        "num": "2",
+        "title": "Instant Response",
+        "text": "The AI replies in seconds, including evenings and weekends when most people enquire.",
+        "more": []
+       },
+       {
+        "num": "3",
+        "title": "Answer Membership Questions",
+        "text": "Approved information about classes, timetables and membership options is shared on request.",
+        "more": []
+       },
+       {
+        "num": "4",
+        "title": "Book a Free Trial",
+        "text": "Interested leads choose a session and receive a confirmation.",
+        "more": []
+       },
+       {
+        "num": "5",
+        "title": "Reminders & No-Show Follow-Up",
+        "text": "Reminders go out before the visit, and people who miss it are offered a new time.",
+        "more": []
+       },
+       {
+        "num": "6",
+        "title": "Join Follow-Up",
+        "text": "Trial visitors who have not joined are followed up automatically, with your team alerted for a personal touch.",
+        "more": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "Gym Lead Automation FAQs",
+      "kicker": "Questions",
+      "sub": "What fitness businesses ask before getting started."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How can a gym automate membership enquiries and free trial bookings?",
+        "a": "An AI assistant answers common membership questions, collects the person's details and goals, offers free trial slots from your calendar and confirms the booking, all without staff having to reply manually. Our guide to <a href=\"/post/gym-lead-follow-up-automation\">gym lead follow-up automation</a> covers the full process. This gym membership automation also supports personal trainers who want lead generation and follow-up without extra admin."
+       },
+       {
+        "q": "Can it follow up trial no-shows and old leads?",
+        "a": "Yes. People who miss a trial are offered a new time, and older leads can be re-engaged with a short, friendly sequence that you approve in advance."
+       },
+       {
+        "q": "Does it work with WhatsApp and Instagram?",
+        "a": "Yes. WhatsApp, Instagram DMs, Facebook Messenger, SMS and web chat can be connected to the same assistant, within each platform's messaging rules."
+       },
+       {
+        "q": "Can it work with my current gym software or CRM?",
+        "a": "We connect forms, calendars and CRMs such as GoHighLevel, and use integrations or webhooks for other tools. Compatibility with a specific gym management system depends on whether it offers an API, which we check during the strategy call. A gym CRM such as GoHighLevel can hold every lead, trial and member conversation."
+       }
+      ]
      }
     ]
    }
@@ -1307,12 +1739,16 @@
   "cta": {
    "text": "If you want to capture leads more consistently, follow up faster or reduce repetitive manual work, I would be happy to learn about your business and discuss a practical first step."
   },
-  "crumb": "Gyms & Fitness"
+  "crumb": "Gyms & Fitness",
+  "service": {
+   "name": "Gym Lead Automation",
+   "type": "Fitness lead follow-up automation"
+  }
  },
  "/home-services": {
   "path": "/home-services",
-  "title": "AI Lead & Quote Automation for Home Service Businesses | Resolvix AI",
-  "description": "AI lead automation for home service businesses: capture enquiries, collect job details, qualify leads, schedule jobs and follow up on quotes automatically.",
+  "title": "AI Receptionist for Home Service Businesses | Resolvix AI",
+  "description": "AI receptionist for home service businesses: missed call text back, instant quote follow-up and automatic job booking for plumbers, HVAC, electricians and roofers.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -1321,7 +1757,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Turn Service Enquiries Into Booked Jobs — Automatically",
+     "html": "AI Receptionist for Home Service Businesses: More Booked Jobs",
      "cls": ""
     },
     {
@@ -1517,8 +1953,84 @@
       "t": "head",
       "kicker": "How The Automation Works",
       "title": "From First Enquiry to Booked Job",
-      "sub": "The AI receptionist can communicate with patients, answer supported questions, collect appointment information, and guide them toward booking.",
+      "sub": "Whether the lead calls, fills in a form or sends a message, the system responds instantly and moves it toward a booked job.",
       "left": false
+     },
+     {
+      "t": "cards",
+      "cols": 3,
+      "kind": "step",
+      "items": [
+       {
+        "num": "1",
+        "title": "Enquiry or Missed Call",
+        "text": "Calls, web forms and messages are captured, and missed calls trigger an instant text.",
+        "more": []
+       },
+       {
+        "num": "2",
+        "title": "Instant Response",
+        "text": "The customer gets a reply in seconds instead of waiting for you to finish the job.",
+        "more": []
+       },
+       {
+        "num": "3",
+        "title": "Collect Job Details",
+        "text": "The AI asks what service is needed, the location, urgency and any photos or notes.",
+        "more": []
+       },
+       {
+        "num": "4",
+        "title": "Qualify the Request",
+        "text": "Out-of-area or unsuitable requests are filtered so your time goes to real jobs.",
+        "more": []
+       },
+       {
+        "num": "5",
+        "title": "Schedule the Job or Quote",
+        "text": "Customers book a visit or quote slot, and urgent jobs can alert your on-call technician.",
+        "more": []
+       },
+       {
+        "num": "6",
+        "title": "Quote Follow-Up",
+        "text": "Open quotes are followed up automatically until the customer accepts or declines.",
+        "more": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "Home Service AI Receptionist FAQs",
+      "kicker": "Questions",
+      "sub": "Questions from contractors and local service companies."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How does missed call text back help plumbers, electricians and HVAC companies?",
+        "a": "When you cannot answer because you are on a job, the system texts the caller within seconds so they can describe the problem and book. That keeps the lead from calling the next company on the list. Learn more in <a href=\"/post/missed-calls-home-service-businesses\">missed calls in home service businesses</a>. Missed call text back for contractors is simple to set up and starts working immediately."
+       },
+       {
+        "q": "Can an AI receptionist answer calls for a home service business?",
+        "a": "Yes. A <a href=\"/ai-receptionist/voice-ai\">voice AI receptionist</a> answers calls, collects job details and books appointments, and passes urgent cases to a person according to your rules."
+       },
+       {
+        "q": "Can it collect job details and quote requests?",
+        "a": "Yes. It asks the questions you would ask, such as the type of work, address, urgency and photos, and sends a clear summary to your CRM. This quote request automation works like an AI quote assistant that gathers the details before you call back."
+       },
+       {
+        "q": "Can it handle emergency calls?",
+        "a": "You set the rules. Urgent keywords can trigger an instant alert or a call transfer to your on-call technician, while routine requests are booked automatically."
+       }
+      ]
      }
     ]
    }
@@ -1526,12 +2038,16 @@
   "cta": {
    "text": "If you want to capture leads more consistently, follow up faster or reduce repetitive manual work, I would be happy to learn about your business and discuss a practical first step."
   },
-  "crumb": "Home Services"
+  "crumb": "Home Services",
+  "service": {
+   "name": "AI Receptionist for Home Service Businesses",
+   "type": "AI receptionist"
+  }
  },
  "/lead-generation-system": {
   "path": "/lead-generation-system",
-  "title": "Lead Generation & Sales System Case Study (LeadOrbix) | Resolvix AI",
-  "description": "Case study: how Resolvix AI built a connected lead generation and sales system for LeadOrbix with Apollo, Instantly, Make and GoHighLevel.",
+  "title": "Lead Generation System Case Study | Resolvix AI",
+  "description": "Case study: a connected lead generation system with B2B lead generation using Apollo and Instantly, cold outreach automation with GoHighLevel and Make, and booking.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -1544,7 +2060,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Building a Connected Lead Generation & Sales System for LeadOrbix",
+     "html": "Building a Connected Lead Generation System and Sales Pipeline for LeadOrbix",
      "cls": ""
     },
     {
@@ -1978,6 +2494,35 @@
       ]
      }
     ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "Lead Generation System FAQs",
+      "kicker": "Questions",
+      "sub": "Common questions about this project."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is a connected lead generation system?",
+        "a": "It is a set of tools that work together: prospect lists, outreach sequences, a CRM, automation and a booking calendar. Replies are tracked, followed up and turned into booked calls without manual copying between tools. This sales pipeline automation covers outbound lead generation and cold email automation from first contact to booking."
+       },
+       {
+        "q": "How does B2B lead generation with Apollo and Instantly work?",
+        "a": "Prospects are researched and listed in Apollo, outreach sequences run through Instantly, and replies are passed into the CRM through automation. Learn the full approach in <a href=\"/post/b2b-lead-generation-apollo-instantly\">our B2B lead generation guide</a>."
+       },
+       {
+        "q": "Can you build a similar system for my business?",
+        "a": "Yes. Our <a href=\"/lead-generation\">lead generation services</a> include outbound systems like this one. <a href=\"/contact#booking\">Book a free strategy call</a> to discuss your market."
+       }
+      ]
+     }
+    ]
    }
   ],
   "cta": {
@@ -1987,8 +2532,8 @@
  },
  "/our-services": {
   "path": "/our-services",
-  "title": "Our Services | Lead Generation, AI Receptionist & Automation | Resolvix AI",
-  "description": "Resolvix AI services: lead generation, AI voice and chat receptionist, CRM and business automation, and a complete lead-to-appointment system built to book more customers.",
+  "title": "AI Automation Services for Small Business | Resolvix AI",
+  "description": "Business automation services from Resolvix AI: lead generation, AI voice and chat receptionist, CRM and workflow automation and a lead-to-appointment system.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -2001,12 +2546,12 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Our Services",
+     "html": "Our AI Automation Services",
      "cls": ""
     },
     {
      "t": "p",
-     "html": "One connected focus: more qualified leads, answered instantly and booked as appointments. Explore the services that make your customer acquisition smarter.",
+     "html": "One connected focus: more qualified leads, answered instantly and booked as appointments. Explore the AI automation services that make your customer acquisition smarter.",
      "cls": "page-hero__text"
     },
     {
@@ -2497,8 +3042,8 @@
  },
  "/portfolio": {
   "path": "/portfolio",
-  "title": "Projects We've Delivered/Resolvix-ai",
-  "description": "Case studies from Resolvix AI: AI automation for real estate, dental clinics, home services and gyms, plus a connected lead generation and sales system.",
+  "title": "AI Automation Portfolio & Case Studies | Resolvix AI",
+  "description": "Browse the Resolvix AI portfolio: AI automation case studies, lead generation systems, webinar funnels and property lead automation built for real businesses.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -2511,12 +3056,12 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Projects We've Delivered",
+     "html": "AI Automation Portfolio: Projects We’ve Delivered",
      "cls": ""
     },
     {
      "t": "p",
-     "html": "Explore a selection of live, fully built projects we’ve delivered for real businesses across multiple industries. From high-converting websites and AI-powered automation systems to lead capture solutions and custom digital experiences, each project is designed to solve real business challenges and drive meaningful results.",
+     "html": "Explore AI agency case studies and a selection of live, fully built projects we’ve delivered for real businesses across multiple industries. From high-converting websites and AI-powered automation systems to lead capture solutions and custom digital experiences, each project is designed to solve real business challenges and drive meaningful results.",
      "cls": "page-hero__text"
     },
     {
@@ -2693,21 +3238,27 @@
     "@type": "BlogPosting",
     "headline": "How AI Automation Helps Small Businesses Respond to Leads Faster",
     "description": "Learn how AI assistants and automated follow-ups help small businesses answer enquiries quickly, qualify leads and book more conversations.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "author": {
      "@type": "Organization",
-     "name": "Resolvix AI"
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
     },
     "publisher": {
      "@type": "Organization",
      "name": "Resolvix AI",
      "logo": {
       "@type": "ImageObject",
-      "url": "https://www.resolvix-ai.com/assets/images/resolvix-ai-logo.png"
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
      }
     },
-    "mainEntityOfPage": "https://www.resolvix-ai.com/post/ai-automation-for-small-business"
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/ai-automation-for-small-business"
+    },
+    "inLanguage": "en"
    }
   ],
   "hero": null,
@@ -2866,6 +3417,11 @@
       "cls": ""
      },
      {
+      "t": "p",
+      "html": "Related reading: <a href=\"/post/ai-receptionist-for-small-business\">AI Receptionist for Small Business: What It Does and How to Choose One</a>, <a href=\"/post/respond-to-leads-in-under-60-seconds\">How to Respond to Leads in Under 60 Seconds (Without Sitting at Your Phone)</a>, <a href=\"/post/how-to-choose-an-ai-automation-agency\">How to Choose an AI Automation Agency for Your Small Business</a>.",
+      "cls": ""
+     },
+     {
       "t": "h",
       "l": 2,
       "html": "Frequently asked questions",
@@ -2907,21 +3463,27 @@
     "@type": "BlogPosting",
     "headline": "How an AI Receptionist Can Support Dental Clinics",
     "description": "See how an AI receptionist can answer patient questions, guide appointment booking and send reminders for dental clinics.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "author": {
      "@type": "Organization",
-     "name": "Resolvix AI"
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
     },
     "publisher": {
      "@type": "Organization",
      "name": "Resolvix AI",
      "logo": {
       "@type": "ImageObject",
-      "url": "https://www.resolvix-ai.com/assets/images/resolvix-ai-logo.png"
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
      }
     },
-    "mainEntityOfPage": "https://www.resolvix-ai.com/post/ai-receptionist-for-dental-clinics"
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/ai-receptionist-for-dental-clinics"
+    },
+    "inLanguage": "en"
    }
   ],
   "hero": null,
@@ -3123,6 +3685,11 @@
       "cls": ""
      },
      {
+      "t": "p",
+      "html": "Related reading: <a href=\"/post/ai-answering-service-vs-traditional\">24/7 AI Answering Service vs Traditional Answering Service</a>, <a href=\"/post/ai-receptionist-for-small-business\">AI Receptionist for Small Business: What It Does and How to Choose One</a>.",
+      "cls": ""
+     },
+     {
       "t": "h",
       "l": 2,
       "html": "Frequently asked questions",
@@ -3164,21 +3731,27 @@
     "@type": "BlogPosting",
     "headline": "Local SEO Basics for Service-Based Businesses",
     "description": "Practical local SEO basics: Google Business Profile, service pages, reviews and consistent business details for local visibility.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "author": {
      "@type": "Organization",
-     "name": "Resolvix AI"
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
     },
     "publisher": {
      "@type": "Organization",
      "name": "Resolvix AI",
      "logo": {
       "@type": "ImageObject",
-      "url": "https://www.resolvix-ai.com/assets/images/resolvix-ai-logo.png"
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
      }
     },
-    "mainEntityOfPage": "https://www.resolvix-ai.com/post/local-seo-basics-for-service-businesses"
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/local-seo-basics-for-service-businesses"
+    },
+    "inLanguage": "en"
    }
   ],
   "hero": null,
@@ -3371,6 +3944,11 @@
       "cls": ""
      },
      {
+      "t": "p",
+      "html": "Related reading: <a href=\"/post/technical-seo-audit-checklist\">Technical SEO Audit Checklist for Small Business Websites</a>.",
+      "cls": ""
+     },
+     {
       "t": "h",
       "l": 2,
       "html": "Frequently asked questions",
@@ -3412,21 +3990,27 @@
     "@type": "BlogPosting",
     "headline": "Why Missed Calls Cost Home Service Businesses Jobs",
     "description": "Why missed calls and slow replies cost home service businesses jobs, and how automated follow-up can help capture more enquiries.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "author": {
      "@type": "Organization",
-     "name": "Resolvix AI"
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
     },
     "publisher": {
      "@type": "Organization",
      "name": "Resolvix AI",
      "logo": {
       "@type": "ImageObject",
-      "url": "https://www.resolvix-ai.com/assets/images/resolvix-ai-logo.png"
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
      }
     },
-    "mainEntityOfPage": "https://www.resolvix-ai.com/post/missed-calls-home-service-businesses"
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/missed-calls-home-service-businesses"
+    },
+    "inLanguage": "en"
    }
   ],
   "hero": null,
@@ -3634,6 +4218,11 @@
       "cls": ""
      },
      {
+      "t": "p",
+      "html": "Related reading: <a href=\"/post/respond-to-leads-in-under-60-seconds\">How to Respond to Leads in Under 60 Seconds (Without Sitting at Your Phone)</a>, <a href=\"/post/ai-answering-service-vs-traditional\">24/7 AI Answering Service vs Traditional Answering Service</a>.",
+      "cls": ""
+     },
+     {
       "t": "h",
       "l": 2,
       "html": "Frequently asked questions",
@@ -3675,21 +4264,27 @@
     "@type": "BlogPosting",
     "headline": "Lead Follow-Up Tips for Real Estate Agents",
     "description": "Simple lead follow-up ideas for real estate teams: fast replies, clear qualification and automated reminders for property viewings.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "author": {
      "@type": "Organization",
-     "name": "Resolvix AI"
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
     },
     "publisher": {
      "@type": "Organization",
      "name": "Resolvix AI",
      "logo": {
       "@type": "ImageObject",
-      "url": "https://www.resolvix-ai.com/assets/images/resolvix-ai-logo.png"
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
      }
     },
-    "mainEntityOfPage": "https://www.resolvix-ai.com/post/real-estate-lead-follow-up"
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/real-estate-lead-follow-up"
+    },
+    "inLanguage": "en"
    }
   ],
   "hero": null,
@@ -3908,6 +4503,11 @@
       "cls": ""
      },
      {
+      "t": "p",
+      "html": "Related reading: <a href=\"/post/whatsapp-instagram-facebook-ai-automation\">WhatsApp, Instagram and Facebook Messenger AI Automation: A Practical Guide</a>, <a href=\"/post/respond-to-leads-in-under-60-seconds\">How to Respond to Leads in Under 60 Seconds (Without Sitting at Your Phone)</a>.",
+      "cls": ""
+     },
+     {
       "t": "h",
       "l": 2,
       "html": "Frequently asked questions",
@@ -3949,21 +4549,27 @@
     "@type": "BlogPosting",
     "headline": "What Is GoHighLevel and How Can It Support Your Business?",
     "description": "A plain-language guide to GoHighLevel: CRM, automation, funnels and booking tools in one platform, and who it suits.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
     "datePublished": "2026-11-27",
     "dateModified": "2026-11-27",
     "author": {
      "@type": "Organization",
-     "name": "Resolvix AI"
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
     },
     "publisher": {
      "@type": "Organization",
      "name": "Resolvix AI",
      "logo": {
       "@type": "ImageObject",
-      "url": "https://www.resolvix-ai.com/assets/images/resolvix-ai-logo.png"
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
      }
     },
-    "mainEntityOfPage": "https://www.resolvix-ai.com/post/what-is-gohighlevel"
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/what-is-gohighlevel"
+    },
+    "inLanguage": "en"
    }
   ],
   "hero": null,
@@ -4151,6 +4757,11 @@
      {
       "t": "p",
       "html": "Learn more about our <a href=\"/crm-automation\">GoHighLevel development</a>, or <a href=\"/contact#booking\">book a free call</a> to talk about your business.",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Related reading: <a href=\"/post/gohighlevel-crm-setup-guide\">GoHighLevel CRM Setup Guide: Pipelines, Workflows and Mistakes to Avoid</a>, <a href=\"/post/n8n-vs-make-vs-zapier\">n8n vs Make vs Zapier: Which Workflow Automation Tool Should You Choose?</a>.",
       "cls": ""
      },
      {
@@ -4465,8 +5076,8 @@
  },
  "/real-estate-ai-automation": {
   "path": "/real-estate-ai-automation",
-  "title": "AI Real Estate Lead Automation & Property Chatbot | Resolvix AI",
-  "description": "AI real estate lead automation: capture property leads, qualify buyers, follow up automatically and book viewings with a property chatbot and GoHighLevel CRM.",
+  "title": "Real Estate AI Automation & Lead Follow-Up | Resolvix AI",
+  "description": "Real estate AI automation: AI for real estate agents that captures property leads, qualifies buyers, follows up automatically and books viewings.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -4475,7 +5086,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "AI-Powered Real Estate Lead Automation",
+     "html": "Real Estate AI Automation: Turn Property Enquiries Into Viewings",
      "cls": ""
     },
     {
@@ -4640,12 +5251,105 @@
       ]
      }
     ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "kicker": "How It Works",
+      "title": "From Property Enquiry to Booked Viewing",
+      "sub": "Six steps that run automatically every time a lead arrives.",
+      "left": false
+     },
+     {
+      "t": "cards",
+      "cols": 3,
+      "kind": "step",
+      "items": [
+       {
+        "num": "1",
+        "title": "Enquiry Captured",
+        "text": "Leads from your website, listing portals, WhatsApp and social media land in one place.",
+        "more": []
+       },
+       {
+        "num": "2",
+        "title": "Instant Reply",
+        "text": "The AI assistant answers within seconds, day or night, and starts the conversation.",
+        "more": []
+       },
+       {
+        "num": "3",
+        "title": "Qualify the Lead",
+        "text": "It asks whether they are buying, renting or selling, plus budget, area and timeline.",
+        "more": []
+       },
+       {
+        "num": "4",
+        "title": "Share Approved Information",
+        "text": "Details you approve about listings, areas and next steps are shared on request.",
+        "more": []
+       },
+       {
+        "num": "5",
+        "title": "Book the Viewing",
+        "text": "Qualified leads pick a time, get a confirmation and a reminder.",
+        "more": []
+       },
+       {
+        "num": "6",
+        "title": "Follow Up & Update the CRM",
+        "text": "Every conversation is logged, and leads who go quiet are followed up automatically.",
+        "more": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "Real Estate AI Automation FAQs",
+      "kicker": "Questions",
+      "sub": "Questions agents and agencies ask us most."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How does real estate AI automation help agents?",
+        "a": "It replies to every property enquiry within seconds, asks qualification questions, shares approved information, books viewings and follows up with leads who go quiet, so agents spend more time on viewings and negotiations and less on chasing messages. It works as real estate CRM automation and as a real estate chatbot on your website."
+       },
+       {
+        "q": "Can an AI assistant qualify buyers and answer property enquiries 24/7?",
+        "a": "Yes. It can ask whether the lead wants to buy, rent or sell, their budget, location and timeline, answer approved questions at any hour and pass serious leads to your team with a short summary. This kind of real estate lead qualification also lets the AI assistant answer property enquiries around the clock."
+       },
+       {
+        "q": "Does it work with WhatsApp and web chat?",
+        "a": "Yes. WhatsApp, web chat, SMS, Instagram, Facebook Messenger and email can be connected, subject to each platform's messaging rules. See <a href=\"/post/real-estate-lead-follow-up\">real estate lead follow-up</a> for the process in detail. WhatsApp automation for real estate agents is one of the most common setups."
+       },
+       {
+        "q": "Can it book property viewings automatically?",
+        "a": "Yes. The AI offers open slots from your calendar, confirms the viewing and sends reminders, and everything is recorded in your CRM. Our <a href=\"/ai-receptionist/voice-ai\">voice AI</a> can also answer property calls. This property viewing booking automation keeps your calendar and CRM in sync."
+       }
+      ]
+     }
+    ]
    }
   ],
   "cta": {
    "text": "If you want to capture leads more consistently, follow up faster or reduce repetitive manual work, I would be happy to learn about your business and discuss a practical first step."
   },
-  "crumb": "Real Estate AI Automation"
+  "crumb": "Real Estate AI Automation",
+  "service": {
+   "name": "Real Estate AI Automation",
+   "type": "Real estate lead automation"
+  }
  },
  "/terms-and-conditions": {
   "path": "/terms-and-conditions",
@@ -5555,8 +6259,8 @@
  },
  "/webinar-registration": {
   "path": "/webinar-registration",
-  "title": "Webinar Registration & Automation Case Study | Resolvix AI",
-  "description": "Case study: a webinar registration website and GoHighLevel automation covering registration, reminders, attendance checks and follow-up.",
+  "title": "Webinar Registration Page & Automation Case Study | Resolvix AI",
+  "description": "Case study: a webinar registration page with CRM tracking, automated confirmations, reminders and attendance follow-up, built with GoHighLevel automation.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -5569,7 +6273,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Webinar Registration & Automation System",
+     "html": "Webinar Registration Page & Automation System",
      "cls": ""
     },
     {
@@ -5898,6 +6602,35 @@
       ]
      }
     ]
+   },
+   {
+    "id": null,
+    "theme": "tint",
+    "blocks": [
+     {
+      "t": "head",
+      "title": "Webinar Automation FAQs",
+      "kicker": "Questions",
+      "sub": "Questions about webinar registration and follow-up."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How does a GoHighLevel webinar funnel work?",
+        "a": "A landing page captures registrations into the CRM, automated confirmations and reminders go out by email and SMS, and follow-up sequences are triggered depending on whether the person attended. This lets you run webinars without manual list handling."
+       },
+       {
+        "q": "Can webinar reminders and follow-ups be automated?",
+        "a": "Yes. Reminders before the event and follow-up after it, including replays and calls to book, can run automatically from the CRM. Webinar reminder automation and webinar follow-up automation keep registrants engaged without manual work."
+       },
+       {
+        "q": "Can you build a webinar registration page for my business?",
+        "a": "Yes. See our <a href=\"/crm-automation\">CRM and workflow automation</a> service or <a href=\"/contact#booking\">book a free strategy call</a>."
+       }
+      ]
+     }
+    ]
    }
   ],
   "cta": {
@@ -5907,8 +6640,8 @@
  },
  "/lead-generation": {
   "path": "/lead-generation",
-  "title": "Lead Generation Services | Qualified Leads | Resolvix AI",
-  "description": "Attract qualified customers with Meta Ads, Google Ads, SEO, cold email and LinkedIn outreach, prospect research and landing pages built to book appointments.",
+  "title": "Lead Generation Services: SEO, PPC & Outbound | Resolvix AI",
+  "description": "Lead generation services for service businesses: SEO, Google Ads and Meta Ads management, cold email and LinkedIn outreach, and landing pages that book appointments.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -5921,12 +6654,12 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Generate More Qualified Leads. Create More Opportunities.",
+     "html": "Lead Generation Services: More Qualified Leads, More Opportunities",
      "cls": ""
     },
     {
      "t": "p",
-     "html": "We help businesses attract potential customers through targeted digital marketing, outbound outreach and strategic lead generation campaigns.",
+     "html": "We help businesses attract potential customers through targeted digital marketing, outbound outreach and strategic lead generation campaigns, from SEO and PPC management to B2B cold email.",
      "cls": ""
     },
     {
@@ -6020,7 +6753,7 @@
       "items": [
        {
         "title": "Meta Ads & Google Ads",
-        "text": "Paid campaigns on Facebook, Instagram and Google that target people ready to enquire, with offers and ad copy written to book appointments.",
+        "text": "Paid campaigns on Facebook, Instagram and Google that target people ready to enquire, with offers and ad copy written to book appointments. Includes Google Ads and Meta Ads management with ongoing PPC optimisation.",
         "more": [],
         "icon": "target",
         "list": [
@@ -6038,7 +6771,8 @@
         "list": [
          "Local SEO and Google Business Profile",
          "Service and location pages",
-         "Content that answers buyer questions"
+         "Content that answers buyer questions",
+         "Technical SEO audit and on-page optimisation"
         ],
         "listKind": "checks"
        },
@@ -6290,6 +7024,18 @@
        {
         "q": "How do you measure results?",
         "a": "We track the source of every enquiry, the cost per lead and the number of booked appointments, then review the numbers with you and adjust the campaigns. We do not promise fixed results."
+       },
+       {
+        "q": "Do you offer SEO services, PPC management services and Google Ads management for small businesses?",
+        "a": "Yes. We combine SEO, Google Ads and Meta Ads management so you can start with the channel that fits your budget and market, then add others as results come in. Every campaign is tracked back to enquiries and booked appointments, not only clicks."
+       },
+       {
+        "q": "Do you provide B2B lead generation with cold email and LinkedIn outreach?",
+        "a": "Yes. We research your ideal customer profile, build targeted prospect lists and run cold email and LinkedIn sequences that start conversations with decision makers. Replies flow into your CRM so each one is tracked. See our <a href=\"/lead-generation-system\">lead generation system case study</a> for an example."
+       },
+       {
+        "q": "Can you automate lead generation and follow-up?",
+        "a": "Yes. Lead generation automation connects campaigns, landing pages and your CRM so new leads are captured, followed up and booked automatically. The <a href=\"/lead-to-appointment-system\">complete lead-to-appointment system</a> adds AI receptionists on top."
        }
       ]
      }
@@ -6308,8 +7054,8 @@
  },
  "/ai-receptionist": {
   "path": "/ai-receptionist",
-  "title": "AI Receptionist for Appointment Booking | Resolvix AI",
-  "description": "AI voice and chat receptionists answer calls and messages 24/7, qualify leads, follow up automatically and book appointments for your business.",
+  "title": "AI Receptionist for Small Business | Resolvix AI",
+  "description": "An AI receptionist for small business that answers calls and messages 24/7, qualifies leads, follows up and books appointments automatically on your calendar.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -6322,7 +7068,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Never Miss Another Opportunity to Connect With a Potential Customer.",
+     "html": "AI Receptionist That Never Misses a Potential Customer.",
      "cls": ""
     },
     {
@@ -6693,6 +7439,14 @@
        {
         "q": "How quickly can I get started?",
         "a": "The timeline depends on your channels, calendar and CRM. We confirm it during your free strategy call after reviewing how your enquiries are handled today."
+       },
+       {
+        "q": "Can an AI receptionist answer calls and book appointments for a small business?",
+        "a": "Yes. It answers calls and messages, asks qualifying questions, answers approved questions and books appointments on your calendar, around the clock, and hands over to your team when a person is needed. Our guide to the <a href=\"/post/ai-receptionist-for-small-business\">AI receptionist for small business</a> explains it in more detail."
+       },
+       {
+        "q": "Is an AI receptionist better than a 24/7 answering service?",
+        "a": "They solve different problems. A traditional answering service usually takes a message for you to act on later, while an AI receptionist can answer, qualify and book directly. Many businesses use the AI first and keep a human for complex or urgent cases. We compare both in <a href=\"/post/ai-answering-service-vs-traditional\">AI answering service vs traditional answering service</a>."
        }
       ]
      }
@@ -6711,8 +7465,8 @@
  },
  "/ai-receptionist/voice-ai": {
   "path": "/ai-receptionist/voice-ai",
-  "title": "Voice AI Receptionist | 24/7 Call Answering | Resolvix AI",
-  "description": "A Voice AI receptionist that answers every call, qualifies callers, books appointments on your calendar and sends instant confirmations, day and night.",
+  "title": "AI Voice Agent for Call Answering | Resolvix AI",
+  "description": "Resolvix Voice AI is an AI voice agent and 24/7 AI answering service that answers every call, qualifies callers, books appointments and texts back missed calls.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -6725,7 +7479,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Every Call Answered. Every Appointment Booked.",
+     "html": "AI Voice Agent: Every Call Answered. Every Appointment Booked.",
      "cls": ""
     },
     {
@@ -7066,6 +7820,14 @@
        {
         "q": "Where is the call information stored?",
         "a": "Call details and summaries are logged in your CRM so your team can see every conversation. Our Privacy Policy explains how we handle information."
+       },
+       {
+        "q": "What is an AI voice agent?",
+        "a": "An AI voice agent is a phone assistant that talks to callers in natural language. It answers, finds out why they are calling, answers approved questions, books appointments and sends a summary to your CRM, with a transfer to your team when needed. This is also known as AI call answering."
+       },
+       {
+        "q": "How is a 24/7 AI answering service different from voicemail?",
+        "a": "Voicemail records a message and waits for you to call back. An AI answering service speaks with the caller immediately, can book the appointment during the call and sends a text if the caller drops off. Read the full comparison in our <a href=\"/post/ai-answering-service-vs-traditional\">AI answering service guide</a>."
        }
       ]
      }
@@ -7121,8 +7883,8 @@
  },
  "/ai-receptionist/conversational-ai": {
   "path": "/ai-receptionist/conversational-ai",
-  "title": "Conversational AI Agents | WhatsApp, SMS & Web Chat | Resolvix AI",
-  "description": "AI conversation agents reply instantly on web chat, WhatsApp, SMS, Instagram and email, qualify leads, follow up and book appointments around the clock.",
+  "title": "AI Chatbot for Business: WhatsApp, SMS & Chat | Resolvix AI",
+  "description": "An AI chatbot for business that replies on WhatsApp, Instagram, Facebook Messenger, SMS and web chat, qualifies leads, follows up and books appointments 24/7.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -7135,7 +7897,7 @@
     {
      "t": "h",
      "l": 1,
-     "html": "One AI Agent. Every Channel. More Booked Appointments.",
+     "html": "AI Chatbot for Business: One Agent. Every Channel. More Bookings.",
      "cls": ""
     },
     {
@@ -7514,6 +8276,18 @@
        {
         "q": "Is this different from a simple website chatbot?",
         "a": "Yes. A basic chatbot answers set questions on one website. A conversational AI agent works across channels, qualifies, follows up and connects to your CRM and calendar."
+       },
+       {
+        "q": "Can you automate WhatsApp, Instagram and Facebook Messenger replies?",
+        "a": "Yes. We connect WhatsApp, Instagram DMs, Facebook Messenger, SMS and web chat to one AI agent that follows your rules, and each platform's messaging policies. Read more in <a href=\"/post/whatsapp-instagram-facebook-ai-automation\">our guide to WhatsApp, Instagram and Facebook AI automation</a>."
+       },
+       {
+        "q": "What is a lead qualification chatbot?",
+        "a": "It is a chatbot that asks the questions you would ask a new enquiry, such as what they need, their location, budget and timing, then scores the lead and books the right next step. Your team receives qualified leads with the conversation attached. The same agent can also work as a customer support chatbot, handling common questions as part of AI customer support automation and escalating the rest to your team."
+       },
+       {
+        "q": "How does missed call text back work?",
+        "a": "When a call goes unanswered, the system sends a text within seconds so the caller can continue by message, share details and book. It is one of the fastest ways to recover enquiries from missed calls. See <a href=\"/post/respond-to-leads-in-under-60-seconds\">how to respond to leads in under 60 seconds</a>."
        }
       ]
      }
@@ -7569,8 +8343,8 @@
  },
  "/crm-automation": {
   "path": "/crm-automation",
-  "title": "CRM & Business Automation Services | Resolvix AI",
-  "description": "CRM setup, sales pipelines, workflow automation, API integrations and lead routing that connect your tools so every lead is tracked, followed up and booked.",
+  "title": "CRM & Workflow Automation Services | Resolvix AI",
+  "description": "CRM automation and business process automation: GoHighLevel CRM setup, sales pipelines, workflow automation and n8n, Make and Zapier integrations.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -7583,12 +8357,12 @@
     {
      "t": "h",
      "l": 1,
-     "html": "Connect Your Business. Automate Your Workflows. Simplify Your Operations.",
+     "html": "CRM & Workflow Automation: Connect Your Business and Simplify Operations",
      "cls": ""
     },
     {
      "t": "p",
-     "html": "We design and implement connected CRM and automation systems to organize your leads, streamline business processes and connect the tools your business already uses.",
+     "html": "We design and implement connected CRM and automation systems to organize your leads, streamline business processes and connect the tools your business already uses. Our business process automation covers CRM setup, workflow automation and integrations built with GoHighLevel, n8n, Make and Zapier.",
      "cls": ""
     },
     {
@@ -7678,7 +8452,7 @@
       "items": [
        {
         "title": "CRM Setup & Configuration",
-        "text": "Your CRM structured around your services, contact fields, tags and team roles.",
+        "text": "Your CRM, including GoHighLevel CRM setup, structured around your services, contact fields, tags and team roles.",
         "more": [],
         "icon": "layers"
        },
@@ -7690,19 +8464,19 @@
        },
        {
         "title": "Workflow Automation",
-        "text": "Automated follow-ups, reminders, tasks and status changes that remove repetitive work.",
+        "text": "Automated follow-ups, reminders, tasks and status changes, including email, SMS and CRM automation, that remove repetitive work.",
         "more": [],
         "icon": "gear"
        },
        {
         "title": "API & Webhook Integrations",
-        "text": "Custom connections between your CRM, forms, ads, calendars and other software.",
+        "text": "Custom connections between your CRM, forms, ads, calendars and other software, including GoHighLevel API integration.",
         "more": [],
         "icon": "code"
        },
        {
         "title": "n8n, Make & Zapier Automation",
-        "text": "Flexible automation scenarios that pass data between the tools you use.",
+        "text": "Flexible n8n, Make.com and Zapier automations that pass data between the tools you use.",
         "more": [],
         "icon": "hub"
        },
@@ -7872,6 +8646,18 @@
        {
         "q": "Can the CRM work with AI receptionists and lead generation?",
         "a": "Yes. It is the backbone of the Complete Lead-to-Appointment System: leads are captured, answered by AI, followed up and booked in one connected flow."
+       },
+       {
+        "q": "Do you offer GoHighLevel CRM setup and workflow automation?",
+        "a": "Yes. We configure GoHighLevel pipelines, contact fields, forms, calendars and workflows, and connect them to your other tools. Our <a href=\"/post/gohighlevel-crm-setup-guide\">GoHighLevel CRM setup guide</a> shows the approach we follow."
+       },
+       {
+        "q": "Can I hire an n8n, Make.com or Zapier automation expert?",
+        "a": "Yes. We build workflows in n8n, Make and Zapier and choose the tool that fits your volume, budget and complexity. If you are unsure which to use, read <a href=\"/post/n8n-vs-make-vs-zapier\">n8n vs Make vs Zapier</a>."
+       },
+       {
+        "q": "What is business process automation?",
+        "a": "Business process automation uses software to run repeatable tasks, such as capturing leads, sending follow-ups, creating tasks and updating records, without manual work, so you can automate repetitive business tasks, with or without AI chatbots. The goal is fewer errors, faster responses and more time for your team."
        }
       ]
      }
@@ -7891,7 +8677,7 @@
  "/lead-to-appointment-system": {
   "path": "/lead-to-appointment-system",
   "title": "Complete Lead-to-Appointment System | Resolvix AI",
-  "description": "One connected system for lead generation, CRM, AI voice and chat receptionist, automated follow-up and appointment booking, built to turn enquiries into appointments.",
+  "description": "One connected system for lead generation, CRM, AI voice and chat receptionist, automated follow-up and appointment booking, built to turn enquiries.",
   "ogType": "website",
   "jsonld": [],
   "hero": {
@@ -8265,5 +9051,2200 @@
    "name": "Complete Lead-to-Appointment System",
    "type": "Lead generation, AI receptionist, CRM automation and appointment booking"
   }
+ },
+ "/post/ai-receptionist-for-small-business": {
+  "path": "/post/ai-receptionist-for-small-business",
+  "title": "AI Receptionist for Small Business Guide | Resolvix AI",
+  "description": "What an AI receptionist for small business does, what it cannot do, how setup works and what to check before you choose one.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "AI Receptionist for Small Business: What It Does and How to Choose One",
+    "description": "What an AI receptionist for small business does, what it cannot do, how setup works and what to check before you choose one.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/ai-receptionist-for-small-business"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "AI Receptionist for Small Business: What It Does and How to Choose One",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · AI Receptionist",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "Most small businesses lose enquiries for a simple reason: nobody is free to answer. The phone rings while you are with a customer, a WhatsApp message arrives at 9 pm, and a web form sits unread until the next morning. An <strong>AI receptionist for small business</strong> is built to close that gap. This guide explains what it does, where it stops and how to choose one sensibly.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What an AI receptionist actually does",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "An AI receptionist is software that answers calls and messages for your business using natural language. Instead of playing a menu or taking a voicemail, it talks with the person, finds out what they need and moves them to a useful next step. In practice that usually means five jobs:",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Answering calls, texts and chat messages instantly, at any hour",
+       "Asking the same qualifying questions you would ask, such as service needed, location and timing",
+       "Answering approved questions about services, opening hours and the booking process",
+       "Booking appointments directly on your calendar and sending confirmations and reminders",
+       "Passing a clear summary to your CRM, and to a person when the situation needs one"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Our <a href=\"/ai-receptionist\">AI receptionist service</a> covers both phone calls, through <a href=\"/ai-receptionist/voice-ai\">Voice AI</a>, and messaging, through <a href=\"/ai-receptionist/conversational-ai\">Conversational AI</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What it cannot do",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A good AI receptionist is honest about its limits. It should not give medical, legal or financial advice, negotiate prices you have not approved or make promises on your behalf. It also will not replace the judgement of your team. The best setups treat it as the first responder: it handles repetitive questions and booking, then hands over cleanly when a person is needed.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Which businesses benefit most",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "The biggest gains appear in businesses where a missed enquiry is a lost sale and the next step is an appointment. Typical examples are <a href=\"/dental-clinics\">dental clinics</a>, <a href=\"/home-services\">plumbers, electricians and HVAC companies</a>, <a href=\"/real-estate-ai-automation\">real estate agencies</a>, <a href=\"/gyms-and-fitness\">gyms and fitness studios</a>, salons, clinics and professional services.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "How setup works",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Setup is less technical than most owners expect. A sensible process looks like this:",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Map how enquiries arrive today: phone, website forms, WhatsApp, Instagram, Facebook and email",
+       "Write down the questions customers ask most, and the answers you approve",
+       "Define what counts as a qualified lead and which cases must go to a person",
+       "Connect your calendar and CRM so bookings and notes land in the right place",
+       "Test with real scenarios, then launch and review conversations weekly"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What affects the cost",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Pricing varies by provider, so compare the drivers rather than only the headline number: how many channels you use, call and message volume, how many integrations are needed, how much custom work goes into the conversation flows and whether ongoing support is included. Be careful with any provider that promises specific revenue results before they understand your business.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Questions to ask before you choose",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Can it book directly into my calendar, or does it only collect details?",
+       "How does it hand over to a person, and what does my team see?",
+       "Who owns the accounts, phone numbers and data if I leave?",
+       "How are mistakes found and corrected after launch?",
+       "How does it handle privacy, recording consent and customer data in my location?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you want a second opinion on your own setup, <a href=\"/contact#booking\">book a free strategy call</a> and we will tell you plainly whether automation is worth it for your business. You can also read how to <a href=\"/post/how-to-choose-an-ai-automation-agency\">choose an AI automation agency</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Is an AI receptionist suitable for a very small business?",
+        "a": "Yes, often more so than for large ones, because a small team has fewer people available to answer. Start with the channel that loses you the most enquiries, usually the phone or WhatsApp, and expand later."
+       },
+       {
+        "q": "Will customers know they are talking to an AI?",
+        "a": "That depends on how you configure it, and in some places disclosure is a legal or ethical requirement. We recommend being transparent and making it easy to reach a person."
+       },
+       {
+        "q": "Can an AI receptionist work with my existing CRM and calendar?",
+        "a": "Usually yes. Common CRMs and calendars connect through native integrations, automation tools or webhooks. We check compatibility before building."
+       },
+       {
+        "q": "How long does it take to get started?",
+        "a": "A focused setup for one or two channels can often launch in a couple of weeks, depending on how clear your processes are and how many integrations are needed."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "AI Receptionist"
+ },
+ "/post/ai-answering-service-vs-traditional": {
+  "path": "/post/ai-answering-service-vs-traditional",
+  "title": "24/7 AI Answering Service vs Traditional Service | Resolvix AI",
+  "description": "Compare a 24/7 AI answering service with a traditional answering service: booking, cost drivers, quality, escalation and when to combine both.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "24/7 AI Answering Service vs Traditional Answering Service",
+    "description": "Compare a 24/7 AI answering service with a traditional answering service: booking, cost drivers, quality, escalation and when to combine both.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/ai-answering-service-vs-traditional"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "24/7 AI Answering Service vs Traditional Answering Service",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · AI Receptionist",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "If calls go unanswered, you have two broad options: pay people to answer them, or use an AI voice agent. A <strong>24/7 AI answering service</strong> and a traditional answering service can both stop callers hitting voicemail, but they work differently and suit different businesses. Here is an honest comparison.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "How a traditional answering service works",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A traditional service uses human operators who answer calls in your business name, take a message and forward it to you by email, text or app. Some can transfer urgent calls or book simple appointments. The strengths are human warmth and flexibility with unusual calls. The usual limits are that operators work from scripts, handle many businesses at once and often end the call with a message you still have to act on.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "How a 24/7 AI answering service works",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "An AI voice agent answers instantly, holds a natural conversation, asks your qualifying questions and can finish the job during the call, for example by checking your calendar and booking the appointment. If a call drops, it can send a text. Our <a href=\"/ai-receptionist/voice-ai\">Voice AI receptionist</a> works this way and logs a summary of each call in your CRM.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Side-by-side comparison",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "<strong>Availability:</strong> both can cover nights and weekends, but AI does not have shifts, queues or busy periods",
+       "<strong>Booking:</strong> AI can book directly on your calendar; many human services only take messages",
+       "<strong>Consistency:</strong> AI asks the same questions every time; humans vary",
+       "<strong>Unusual situations:</strong> humans handle emotion and surprises better, so AI needs clear escalation rules",
+       "<strong>Cost structure:</strong> human services often charge per minute or per call; AI is usually a setup fee plus a subscription or usage fee. Compare real quotes for your call volume",
+       "<strong>Setup:</strong> a human service can start quickly with a script; AI needs conversation design and testing up front"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Where each one fits best",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A traditional service suits businesses with low call volume, highly sensitive calls or callers who strongly expect a human voice. An AI service suits businesses where most calls follow a pattern: book an appointment, ask for a quote, check availability or ask basic questions. That describes most <a href=\"/home-services\">home service companies</a>, <a href=\"/dental-clinics\">dental clinics</a> and many local businesses.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "The hybrid approach",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "You do not have to choose one. Many businesses let the AI answer first, book what it can and transfer anything urgent or complex to a person, either their own team or a human service. This keeps the speed and booking advantage of automation while keeping a human safety net.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Things to check whichever you choose",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "What happens to emergency or high-priority calls?",
+       "Is the caller told the call may be recorded, and is that compliant where you operate?",
+       "Where are call recordings and transcripts stored, and who can see them?",
+       "Can the provider connect to your CRM and calendar?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "If you want to hear how an AI answering service would handle your own calls, <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Is an AI answering service the same as an AI receptionist?",
+        "a": "They overlap. An AI answering service focuses on calls; an AI receptionist may also handle chat and messaging channels such as WhatsApp and SMS. See our <a href=\"/ai-receptionist\">AI receptionist</a> page."
+       },
+       {
+        "q": "Can an AI answering service transfer calls to a person?",
+        "a": "Yes. You define the rules, for example transferring urgent keywords, existing customers or callers who ask for a human."
+       },
+       {
+        "q": "Does an AI answering service work outside business hours?",
+        "a": "Yes. It answers at any time, which is where many businesses recover the enquiries they used to lose to voicemail."
+       },
+       {
+        "q": "Is an AI answering service cheaper than a human one?",
+        "a": "It depends on your call volume and setup. Ask for quotes based on your real number of calls, and include setup, integrations and support in the comparison."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "AI Receptionist"
+ },
+ "/post/respond-to-leads-in-under-60-seconds": {
+  "path": "/post/respond-to-leads-in-under-60-seconds",
+  "title": "How to Respond to Leads in Under 60 Seconds | Resolvix AI",
+  "description": "A practical guide to lead response automation: instant replies, missed call text back, routing and qualification so no enquiry waits.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Respond to Leads in Under 60 Seconds (Without Sitting at Your Phone)",
+    "description": "A practical guide to lead response automation: instant replies, missed call text back, routing and qualification so no enquiry waits.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/respond-to-leads-in-under-60-seconds"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "How to Respond to Leads in Under 60 Seconds (Without Sitting at Your Phone)",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · Lead Follow-Up",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "When someone contacts several businesses at once, the first helpful reply often wins the conversation. You cannot sit at your phone all day, but you can build a system that answers for you. Here is how <strong>lead response automation</strong> works and how to put it in place step by step.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Why speed matters for new enquiries",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "People enquire when they are ready to act, and their attention moves on quickly. A reply that arrives hours later meets a person who has already spoken to someone else. You do not need a perfect answer in the first minute. You need a prompt, friendly one that confirms you received the enquiry and moves it forward.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 1: put every channel in one place",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Leads arrive through forms, calls, WhatsApp, Instagram, Facebook, email and ads. If each lives in a different app, replies depend on someone remembering to check. Route them all into one CRM or inbox so that every new lead creates a contact and triggers the same process. Our <a href=\"/crm-automation\">CRM automation</a> service builds exactly this.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 2: send an instant first reply",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Set an automatic message on each channel that thanks the person, names your business and asks one useful question, such as what they need help with. Keep it short and human, and make clear who is replying. This single step turns a silent lead into an active conversation.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 3: add missed call text back",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Missed calls are some of the most valuable leads, because the caller wanted to talk right now. With missed call text back, an unanswered call triggers a text within seconds, for example: sorry we missed you, how can we help? The caller can reply and continue the conversation by message. This is especially powerful for trades and clinics, as covered in <a href=\"/post/missed-calls-home-service-businesses\">missed calls in home service businesses</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 4: qualify automatically",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Once the conversation starts, an AI agent or a simple form flow can ask the questions you would ask yourself: what service, where, how urgent, what budget or timeline. Qualified leads are routed to a person or offered a booking link; others receive helpful information and a later follow-up.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 5: route and alert the right person",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Decide who owns each lead and send them an instant alert with the lead details and conversation. For teams, use round-robin or territory rules so nobody wonders whose lead it is. Add a reminder if a high-priority lead has not been contacted within a set time.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 6: follow up until you get an answer",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A fast first reply is only the start. Build a short sequence of follow-ups by SMS, WhatsApp or email over several days, and stop it automatically when the person replies or books. Always include a simple way to opt out, and follow the messaging rules that apply to your country and platform.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Common mistakes",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Sending a long, salesy first message instead of a short question",
+       "Automating replies but not tracking who still needs a human",
+       "Ignoring after-hours leads because nobody is working",
+       "Forgetting consent and opt-out rules for SMS and email"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "To see how this fits together end to end, explore the <a href=\"/lead-to-appointment-system\">complete lead-to-appointment system</a>, or <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is lead response automation?",
+        "a": "It is software that replies to new enquiries instantly, qualifies them, notifies your team and follows up automatically, so response speed does not depend on someone being available."
+       },
+       {
+        "q": "Does an instant reply have to be an AI?",
+        "a": "No. A simple automatic message can handle the first reply. AI becomes useful when you want it to hold a conversation, answer questions and book appointments."
+       },
+       {
+        "q": "How does missed call text back work?",
+        "a": "When a call is not answered, your phone system or CRM triggers an automatic text to the caller. They reply, and the conversation continues by message."
+       },
+       {
+        "q": "Is automated texting legal?",
+        "a": "Rules vary by country and by the type of message. In general you need appropriate consent, clear identification and an opt-out option. Check the rules where you and your customers are based."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "Lead Follow-Up"
+ },
+ "/post/whatsapp-instagram-facebook-ai-automation": {
+  "path": "/post/whatsapp-instagram-facebook-ai-automation",
+  "title": "WhatsApp, Instagram & Facebook AI Automation Guide | Resolvix AI",
+  "description": "How WhatsApp AI automation, Instagram DM automation and Facebook Messenger automation work for businesses, with rules to follow and mistakes to avoid.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "WhatsApp, Instagram and Facebook Messenger AI Automation: A Practical Guide",
+    "description": "How WhatsApp AI automation, Instagram DM automation and Facebook Messenger automation work for businesses, with rules to follow and mistakes to avoid.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/whatsapp-instagram-facebook-ai-automation"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "WhatsApp, Instagram and Facebook Messenger AI Automation: A Practical Guide",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · Conversational AI",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "Many customers now prefer to message a business rather than call or fill in a form. That is a great opportunity, and a risk: messages pile up across three or four inboxes and answers arrive late. <strong>WhatsApp AI automation</strong>, <strong>Instagram DM automation</strong> and <strong>Facebook Messenger automation</strong> let one AI agent handle the first conversation on all of them.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What messaging automation can do",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Reply instantly to new messages, including after hours",
+       "Answer frequently asked questions with information you approve",
+       "Qualify the lead by asking about needs, location, budget and timing",
+       "Offer booking times and confirm appointments",
+       "Hand the chat to a person with the full conversation attached",
+       "Follow up with people who stopped replying, within platform rules"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "How the channels differ",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "<strong>WhatsApp</strong> is personal and high-trust, popular for appointments and local services in many regions. Business automation usually runs through the WhatsApp Business Platform, which has rules about opt-in and about which messages a business may start. <strong>Instagram</strong> messages often begin as replies to a story, post or ad, so the first reply needs to match that context. <strong>Facebook Messenger</strong> works well for people who find you through a page or click-to-message ads.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Rules you must respect",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Each platform controls how and when a business may message people, and the details change over time. In general, automation should only message people who contacted you or opted in, should identify itself honestly, must give a way to reach a person or stop messages, and must stay inside the platform's time windows and approved message templates. Always confirm the current policies of Meta and WhatsApp before launching, and treat customer data with care.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Design the conversation before you build",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "The quality of the automation depends on the conversation design more than the technology. Decide what the first message says, the three or four questions that qualify a lead, what the AI is allowed to answer and when it must stop and call a person. Write the answers to your top ten questions in plain language so the AI never has to guess.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Connect it to your CRM and calendar",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A messaging bot that does not connect to your systems creates a new inbox instead of fixing the old ones. Link it to your CRM so every conversation becomes a contact with notes and a stage, and to your calendar so bookings happen in the chat. Our <a href=\"/ai-receptionist/conversational-ai\">Conversational AI</a> service builds this, using tools such as GoHighLevel, n8n and Make.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Mistakes to avoid",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Using a bot that cannot hand over to a person",
+       "Sending promotional messages to people who never opted in",
+       "Giving the AI freedom to quote prices or promise outcomes",
+       "Never reviewing real conversations after launch"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Businesses such as <a href=\"/real-estate-ai-automation\">real estate agencies</a> and <a href=\"/gyms-and-fitness\">gyms</a> get a lot of value from this because most of their enquiries arrive by message. To discuss your channels, <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Can AI automate WhatsApp replies for my business?",
+        "a": "Yes, through the WhatsApp Business Platform, subject to Meta's rules on opt-in, message templates and time windows."
+       },
+       {
+        "q": "Is Instagram DM automation allowed?",
+        "a": "Meta provides official ways to automate replies to people who message your business. Automation has to follow their policies, so use compliant tools and avoid unsolicited mass messaging."
+       },
+       {
+        "q": "Will the AI replace my team in the inbox?",
+        "a": "No. It handles the first reply, qualification and booking, then passes conversations to your team when judgement or a personal touch is needed."
+       },
+       {
+        "q": "Can one AI agent handle all channels together?",
+        "a": "Yes. A single agent can follow the same rules across WhatsApp, Instagram, Facebook Messenger, SMS and web chat, and log everything in one CRM."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "Conversational AI"
+ },
+ "/post/ai-receptionist-for-law-firms": {
+  "path": "/post/ai-receptionist-for-law-firms",
+  "title": "AI Receptionist for Law Firms: Client Intake | Resolvix AI",
+  "description": "How an AI receptionist for law firms handles calls, client intake and appointment scheduling, with guidance on confidentiality, limits and human review.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "AI Receptionist for Law Firms: Client Intake and Appointment Scheduling",
+    "description": "How an AI receptionist for law firms handles calls, client intake and appointment scheduling, with guidance on confidentiality, limits and human review.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/ai-receptionist-for-law-firms"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "AI Receptionist for Law Firms: Client Intake and Appointment Scheduling",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · Law Firms",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "Prospective clients often call several firms in the same afternoon, and many hang up when nobody answers. Lawyers cannot take calls during hearings, meetings and consultations. An <strong>AI receptionist for law firms</strong> can answer, collect the details of the enquiry and book a consultation, while the legal work stays with your team. Used well, AI for law firms is about legal client intake automation and scheduling, not legal advice.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What it should do for a law firm",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Answer calls and messages immediately, including evenings and weekends",
+       "Ask structured intake questions: type of matter, location, urgency and preferred contact method",
+       "Book initial consultations into the right lawyer's calendar",
+       "Send confirmations and reminders to reduce missed appointments",
+       "Log a summary of every enquiry in your case or CRM system for review"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What it must not do",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "An AI receptionist is not a lawyer. It should not give legal advice, assess the merits of a case, promise outcomes or create the impression that an attorney-client relationship exists. Configure it to say clearly that it can book a consultation and pass information to the firm, and to refer legal questions to a lawyer. Rules about advertising, intake and communication differ by jurisdiction and professional body, so review your local requirements.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Confidentiality and data handling",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Law firms handle sensitive information, so intake should collect only what is needed to schedule and triage. Avoid asking callers to share detailed facts of their case in chat or on an automated call. Decide where recordings and transcripts are stored, who can access them and how long they are kept, and confirm that the tools you use meet your own security and retention policies.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Designing a good intake flow",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A good flow is short and respectful. Start with a clear greeting that explains what the assistant can do, ask for the caller's name and contact details, then the type of matter from a list of practice areas, then urgency. For urgent or sensitive matters, such as a person in custody or an approaching court deadline, the system should transfer the call or alert a lawyer immediately according to your rules.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Conflict checks and qualification",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "The AI can collect the names of the other parties so your team can run conflict checks before the consultation, and it can filter out enquiries that fall outside your practice areas or location. A human should still review every enquiry before any engagement decision is made.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "How to measure it",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Percentage of calls answered, including out of hours",
+       "Number of consultations booked from enquiries",
+       "Time between enquiry and first response",
+       "Consultation no-show rate"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Our <a href=\"/ai-receptionist\">AI receptionist</a> and <a href=\"/ai-receptionist/voice-ai\">Voice AI</a> can be configured around these needs, and our <a href=\"/crm-automation\">CRM automation</a> connects intake to your pipeline. To talk through a safe setup for your firm, <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Can an AI receptionist give legal advice?",
+        "a": "No, and it should be configured not to. It collects intake information and books consultations, and refers legal questions to your lawyers."
+       },
+       {
+        "q": "Is client intake automation safe for confidential matters?",
+        "a": "It can be, when you limit what is collected, choose secure tools and storage, and follow your professional and local data protection rules. Review the setup with your own compliance advisor."
+       },
+       {
+        "q": "Can it route urgent legal enquiries to a lawyer?",
+        "a": "Yes. You define the urgent cases and the rules, for example an immediate alert or call transfer to the on-call lawyer."
+       },
+       {
+        "q": "Does it work for solo lawyers and small firms?",
+        "a": "Yes. Small firms often benefit most, because the lawyer is usually the same person who would otherwise be answering calls."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "Law Firms"
+ },
+ "/post/ai-for-car-dealerships-lead-follow-up": {
+  "path": "/post/ai-for-car-dealerships-lead-follow-up",
+  "title": "AI for Car Dealerships: Lead Follow-Up Guide | Resolvix AI",
+  "description": "How AI lead follow-up and appointment booking help car dealerships respond faster, book test drives and keep enquiries from going cold.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "AI for Car Dealerships: Faster Lead Follow-Up and More Test Drives Booked",
+    "description": "How AI lead follow-up and appointment booking help car dealerships respond faster, book test drives and keep enquiries from going cold.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/ai-for-car-dealerships-lead-follow-up"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "AI for Car Dealerships: Faster Lead Follow-Up and More Test Drives Booked",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · Auto Dealerships",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "A dealership receives enquiries from many sources at once: website forms, listing sites, social media, phone calls and walk-ins. Salespeople are often with customers on the floor, so new leads wait. <strong>AI for car dealerships</strong> focuses on one thing: responding quickly and moving each lead toward a test drive. In practice that means an AI sales assistant for car dealerships that handles vehicle enquiry automation, test drive booking automation and car dealership lead follow-up automation in one place.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Where dealership leads get lost",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Online enquiries that arrive after hours or on weekends",
+       "Calls that go to voicemail while the team is with customers",
+       "Leads that need several follow-ups but only receive one",
+       "No clear owner for each lead, so everyone assumes someone else replied",
+       "Test drives that are booked but not confirmed, so customers do not show"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What an AI assistant can do",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "An AI assistant can reply to a new enquiry within seconds on web chat, WhatsApp, SMS or email, confirm which vehicle the customer asked about, ask a few qualifying questions and offer test drive times. It can answer approved questions about availability, opening hours and the next steps, then pass a complete summary to the salesperson.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Questions worth asking automatically",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Which vehicle or type of vehicle are you interested in?",
+       "Are you buying now, or still comparing options?",
+       "Do you have a vehicle to trade in?",
+       "Do you plan to pay in cash, finance or lease?",
+       "When would you like to come in for a test drive?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "These answers help the sales team prepare and prioritise. Keep the questions short and optional, and avoid collecting sensitive financial information in chat.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Book test drives and reduce no-shows",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Connect the assistant to your calendar so customers can choose a test drive time in the conversation. Send an immediate confirmation, a reminder the day before and another a few hours ahead, and let the customer reschedule with one reply. Notify the salesperson so the vehicle and paperwork are ready.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Follow up after visits and quotes",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Many sales are decided after the first visit. Automatic follow-ups can check in after a test drive, share the quote the customer asked for and remind them of the next step. Sequences should stop the moment the customer replies or books, and your team should be alerted so a real person continues the conversation.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Keep it honest and compliant",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "The AI should never invent availability, prices or finance terms. Give it only approved information, make it easy to reach a person and follow the consent and opt-out rules for SMS and email in your market.",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "This is the same system we build for other appointment-based businesses, described in our <a href=\"/lead-to-appointment-system\">complete lead-to-appointment system</a>. You can also read how <a href=\"/post/respond-to-leads-in-under-60-seconds\">responding to leads in under 60 seconds</a> works in practice, or <a href=\"/contact#booking\">book a free strategy call</a> to discuss your dealership.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Can AI book test drives for a car dealership?",
+        "a": "Yes. It can check your calendar, offer time slots, confirm the booking, send reminders and notify the salesperson."
+       },
+       {
+        "q": "Which lead sources can be connected?",
+        "a": "Website forms, chat, WhatsApp, SMS, email and calls can all feed one system. Third-party listing sites depend on whether they provide email or API access, which we check during setup."
+       },
+       {
+        "q": "Will AI replace salespeople?",
+        "a": "No. It handles speed and routine follow-up so salespeople can spend their time with ready buyers."
+       },
+       {
+        "q": "Can it follow up leads that went quiet?",
+        "a": "Yes. You approve a short sequence that checks in over several days or weeks and stops as soon as the customer responds."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "Auto Dealerships"
+ },
+ "/post/gym-lead-follow-up-automation": {
+  "path": "/post/gym-lead-follow-up-automation",
+  "title": "Gym Lead Follow-Up Automation: Trials to Members | Resolvix AI",
+  "description": "How gym lead follow-up automation turns enquiries into free trials and members: instant replies, trial reminders, no-show follow-up and re-engagement.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gym Lead Follow-Up Automation: How to Turn Trial Enquiries Into Members",
+    "description": "How gym lead follow-up automation turns enquiries into free trials and members: instant replies, trial reminders, no-show follow-up and re-engagement.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/gym-lead-follow-up-automation"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "Gym Lead Follow-Up Automation: How to Turn Trial Enquiries Into Members",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · Gyms & Fitness",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "Gym enquiries arrive at awkward times: evenings, weekends, during classes. People who message at 8 pm are usually motivated, but that motivation fades fast. <strong>Gym lead follow-up automation</strong> makes sure each enquiry gets a quick reply, a trial booking and a friendly follow-up until they join or say no.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "The gym enquiry journey",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Most new members follow a similar path: they find you through Instagram, Facebook, Google or a friend, ask about prices or classes, book a free trial, visit and then decide. Leads can leak out at every step, which is why each one needs its own automation.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 1: reply instantly on the channel they used",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "If someone sends an Instagram DM, answer on Instagram. If they fill in a form, send an SMS or WhatsApp message. An <a href=\"/ai-receptionist/conversational-ai\">AI chat assistant</a> can answer common questions about classes, timetables and membership options with details you approve, and ask about their goals.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 2: book the free trial in the conversation",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Offer two or three trial times directly in the chat rather than telling people to call. The booking should appear on your calendar, trigger a confirmation and ask the visitor what they would like to focus on, so the coach can welcome them properly.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 3: remind and re-engage no-shows",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Send a reminder the day before and a short one on the day. If the person does not show, send a friendly message the same day offering to rebook, with no pressure. Many missed trials are simple scheduling problems, not lost interest.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 4: follow up after the trial",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "After the visit, ask how it went and offer a clear next step, such as a membership consultation. Alert your team if the visitor replies, so a person can take over. If they do not join, keep in touch with a few useful messages over the following weeks rather than going silent.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 5: wake up old leads",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Your CRM probably holds old enquiries and past trial visitors. A short re-engagement campaign, such as a seasonal offer or a new class announcement, can bring some back. Only message people who have given consent, and always include an easy way to opt out.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What to track",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Enquiries received and how fast each was answered",
+       "Free trials booked and attended",
+       "Trial-to-member conversion rate",
+       "Leads reactivated from old lists"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Our <a href=\"/gyms-and-fitness\">gym lead automation</a> is built around these steps, using a CRM such as GoHighLevel to keep every conversation in one place. If you want to see how it would work for your gym, <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How do gyms follow up leads automatically?",
+        "a": "By connecting enquiry channels to a CRM and using automated replies, trial booking, reminders and follow-up sequences that stop when the lead responds or joins."
+       },
+       {
+        "q": "Should gyms use WhatsApp for lead follow-up?",
+        "a": "Where customers use it, yes. WhatsApp is popular for quick questions and trial bookings, but you need consent and must follow the platform's rules on business messaging."
+       },
+       {
+        "q": "How many follow-ups are too many?",
+        "a": "There is no fixed number, but each message should be useful, spaced out and easy to opt out of. Stop immediately when someone replies or asks you to stop."
+       },
+       {
+        "q": "Can automation help with no-shows?",
+        "a": "Reminders and quick rebooking offers reduce no-shows and recover many missed trials. Results vary by gym."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "Gyms & Fitness"
+ },
+ "/post/n8n-vs-make-vs-zapier": {
+  "path": "/post/n8n-vs-make-vs-zapier",
+  "title": "n8n vs Make vs Zapier: Which to Choose | Resolvix AI",
+  "description": "n8n vs Make vs Zapier compared for business workflow automation: ease of use, flexibility, hosting, AI workflows and which suits your team.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "n8n vs Make vs Zapier: Which Workflow Automation Tool Should You Choose?",
+    "description": "n8n vs Make vs Zapier compared for business workflow automation: ease of use, flexibility, hosting, AI workflows and which suits your team.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/n8n-vs-make-vs-zapier"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "n8n vs Make vs Zapier: Which Workflow Automation Tool Should You Choose?",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · Automation",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "All three tools connect your apps so work happens without copying and pasting. They differ in how easy they are, how much logic they handle and how you pay. Here is how <strong>n8n, Make and Zapier</strong> compare, from the viewpoint of a team that builds automations for businesses.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Zapier: the easiest way to start",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Zapier is built for simplicity. You pick a trigger and one or more actions, and it has a very large library of app integrations. It is a good fit for straightforward, linear automations, such as sending new form entries to a CRM and a Slack channel. Costs are usually based on the number of tasks, so high-volume or multi-step workflows can become expensive. Complex branching logic is possible but less comfortable.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Make: visual and flexible",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Make, formerly Integromat, uses a visual canvas where you can see data flow between modules. It handles branches, loops, filters and data transformation well, and it is often more cost-effective than Zapier for complex scenarios. The learning curve is steeper, but it suits teams that want more control without writing much code.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "n8n: maximum control",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "n8n is a workflow tool that can be self-hosted as well as used as a cloud service. It offers a visual editor with the option to add code, strong support for HTTP requests and webhooks and good building blocks for AI agent workflows. It suits technical teams or businesses that want control over data location and costs at scale. The trade-off is that self-hosting means you are responsible for hosting, updates and monitoring.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Quick comparison",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "<strong>Ease of use:</strong> Zapier is easiest, Make is moderate, n8n needs the most technical comfort",
+       "<strong>Complex logic:</strong> n8n and Make are stronger than Zapier",
+       "<strong>App library:</strong> Zapier has the broadest selection, though Make and n8n cover most popular apps and any REST API",
+       "<strong>Hosting and data control:</strong> n8n can be self-hosted; Zapier and Make are cloud services",
+       "<strong>AI workflows:</strong> all three can call AI models; n8n and Make give more control over multi-step agent flows",
+       "<strong>Cost model:</strong> Zapier by tasks, Make by operations, n8n by executions or self-hosted infrastructure. Check current pricing before deciding"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "How to decide",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Simple, low-volume automations and a non-technical team: start with Zapier",
+       "Complex scenarios with branching and data handling, at a moderate budget: consider Make",
+       "High volume, sensitive data or AI-heavy workflows, with technical support available: consider n8n"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Many businesses use a mix, for example Zapier for a few simple connections and Make or n8n for the core lead-handling workflow. What matters more than the tool is the design: clear triggers, error handling, logging and someone responsible for maintaining it.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "When to bring in help",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "If an automation touches leads, payments or customer messages, mistakes cost money. Our <a href=\"/crm-automation\">CRM and workflow automation</a> service builds and maintains n8n, Make and Zapier workflows connected to your CRM, including <a href=\"/post/gohighlevel-crm-setup-guide\">GoHighLevel</a>. To get a recommendation for your situation, <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "Is n8n better than Zapier?",
+        "a": "Not for every case. n8n offers more control and flexibility, while Zapier is easier for simple automations. The right choice depends on complexity, volume and technical skill."
+       },
+       {
+        "q": "Is Make cheaper than Zapier?",
+        "a": "For multi-step workflows Make is often cheaper, but pricing models change, so compare current plans using your expected volume."
+       },
+       {
+        "q": "Can I self-host n8n?",
+        "a": "Yes. n8n can be self-hosted, which gives you control over data and infrastructure but requires ongoing maintenance."
+       },
+       {
+        "q": "Can these tools build AI agents?",
+        "a": "They can connect AI models to your apps and run multi-step AI workflows. Reliable AI agents also need careful prompts, testing and monitoring."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "Automation"
+ },
+ "/post/gohighlevel-crm-setup-guide": {
+  "path": "/post/gohighlevel-crm-setup-guide",
+  "title": "GoHighLevel CRM Setup Guide: Pipelines & Workflows | Resolvix AI",
+  "description": "A practical GoHighLevel CRM setup guide: pipelines, custom fields, calendars, workflows, snapshots and the mistakes to avoid.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "GoHighLevel CRM Setup Guide: Pipelines, Workflows and Mistakes to Avoid",
+    "description": "A practical GoHighLevel CRM setup guide: pipelines, custom fields, calendars, workflows, snapshots and the mistakes to avoid.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/gohighlevel-crm-setup-guide"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "GoHighLevel CRM Setup Guide: Pipelines, Workflows and Mistakes to Avoid",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · GoHighLevel",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "GoHighLevel can run your CRM, calendars, forms, SMS, email and automations in one place. That flexibility is also why many accounts end up messy. This <strong>GoHighLevel CRM setup guide</strong> explains the order we recommend, so your system stays clear as it grows. If you are new to the platform, start with <a href=\"/post/what-is-gohighlevel\">what GoHighLevel is</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "1. Start with the customer journey, not the software",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Before you open GoHighLevel, write down how a lead becomes a customer in your business: where enquiries come from, what happens first, who is responsible and what counts as a booking or a sale. Your pipeline should mirror this process rather than a generic template.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "2. Build a clear pipeline",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A pipeline is a set of stages that an opportunity moves through. Keep it short and unambiguous, for example: New Lead, Contacted, Appointment Booked, Appointment Held, Proposal Sent, Won and Lost. Each stage should have a clear meaning, so anyone on your team knows when to move a lead.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "3. Define custom fields and tags",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Create custom fields for information you really use, such as service interested in, preferred location or budget range. Use tags sparingly for states that trigger automation, such as no-show or past customer. Too many tags and fields make reports unreliable.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "4. Connect lead sources",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Route website forms, funnels, ads, calls and messaging channels into the CRM, and tag each contact with its source. This lets you see which channels create real appointments, not only clicks. Our <a href=\"/lead-generation\">lead generation</a> service tracks every campaign back to the CRM.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "5. Set up calendars and booking",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Create calendars for each service or team member with the right availability, buffers and confirmation messages. Connect them to your Google or Outlook calendar to avoid double bookings, and make sure booking a slot moves the contact to the Appointment Booked stage automatically.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "6. Build the core workflows",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "<strong>Instant response:</strong> a reply to every new lead within seconds",
+       "<strong>Missed call text back:</strong> an automatic text when a call is missed",
+       "<strong>Appointment reminders:</strong> confirmations and reminders by SMS and email",
+       "<strong>No-show recovery:</strong> a message offering a new time",
+       "<strong>Follow-up sequence:</strong> a short set of follow-ups that stops when the lead replies or books",
+       "<strong>Internal alerts:</strong> notifications and tasks for your team"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "7. Use snapshots for repeatable builds",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A snapshot is a saved copy of a GoHighLevel setup, including pipelines, workflows, forms and funnels, that can be loaded into another account. If you manage several locations or clients, build a clean base once and reuse it, rather than rebuilding every time.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "8. Test, then document",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Submit test leads on every source, check that each workflow fires once and only once, and look at what the customer actually receives. Write a one-page guide describing the pipeline stages, tags and workflows so the setup survives staff changes.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Common mistakes",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Building automations before the pipeline is clear",
+       "Using dozens of overlapping tags and workflows",
+       "Not stopping follow-up sequences when a lead replies",
+       "Skipping consent and opt-out settings for SMS and email",
+       "Never reviewing reports after launch"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "We handle GoHighLevel CRM setup, workflow automation and integrations as part of our <a href=\"/crm-automation\">CRM automation</a> service. You can also see how it works with <a href=\"/post/n8n-vs-make-vs-zapier\">n8n, Make and Zapier</a>, or <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How long does GoHighLevel setup take?",
+        "a": "A focused setup of pipeline, calendar, forms and core workflows can take days to a couple of weeks, depending on how many sources, services and integrations you have."
+       },
+       {
+        "q": "Do I need a developer to use GoHighLevel?",
+        "a": "Not for the basics, but custom integrations, API work and complex automations are easier with experienced help."
+       },
+       {
+        "q": "What is a GoHighLevel snapshot?",
+        "a": "It is a saved template of an account setup, including pipelines, workflows, forms and funnels, that can be installed in another account."
+       },
+       {
+        "q": "Can GoHighLevel work with n8n or Make?",
+        "a": "Yes. It offers webhooks and an API, so automation tools such as n8n and Make can send data in and out."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "GoHighLevel"
+ },
+ "/post/b2b-lead-generation-apollo-instantly": {
+  "path": "/post/b2b-lead-generation-apollo-instantly",
+  "title": "B2B Lead Generation With Apollo & Instantly | Resolvix AI",
+  "description": "How B2B lead generation with Apollo and Instantly works: ICP, lists, email setup, sequences, CRM routing and compliance basics.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "B2B Lead Generation With Apollo and Instantly: A Step-by-Step Outbound System",
+    "description": "How B2B lead generation with Apollo and Instantly works: ICP, lists, email setup, sequences, CRM routing and compliance basics.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/b2b-lead-generation-apollo-instantly"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "B2B Lead Generation With Apollo and Instantly: A Step-by-Step Outbound System",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · Lead Generation",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "Outbound can fill a calendar with conversations if it is built carefully, and damage your reputation if it is not. <strong>B2B lead generation</strong> with Apollo and Instantly is a popular setup because it covers prospect data, email sending and reply tracking. Here is how a clean system fits together, similar to the one in our <a href=\"/lead-generation-system\">lead generation system case study</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 1: define your ideal customer profile",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Write down who you want to reach: industry, company size, location and the job titles that make buying decisions. A narrow, specific profile gives better replies than a broad list. Also write the one problem you solve for them in plain words.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 2: build and clean the prospect list",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Apollo is a database where you can filter companies and contacts using your profile. Export a focused list, remove duplicates and personal addresses, and verify the emails before sending. Sending to invalid addresses harms your sender reputation quickly.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 3: set up sending infrastructure properly",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Use separate sending domains and mailboxes rather than your main business domain, and configure SPF, DKIM and DMARC authentication on each. Warm up new mailboxes gradually, keep daily volume low and monitor bounces. Instantly is a platform that helps manage multiple mailboxes, warm-up and sending schedules.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 4: write short, relevant sequences",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "A good first email is brief, specific and about the recipient, not about you. Reference something real about their business, state the problem you solve and ask a simple question. Follow up two or three times at sensible intervals with new angles rather than repeating yourself.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 5: route replies into your CRM",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Replies are only valuable if somebody acts on them. Use automation, for example Make or n8n, to push positive replies into a CRM such as GoHighLevel, tag them, notify a salesperson and send a booking link. Our <a href=\"/crm-automation\">CRM automation</a> work covers this connection.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Step 6: book the call and measure",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Track emails sent, reply rate, positive replies, calls booked and calls held. If replies are low, improve the list and message before sending more volume.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Compliance and reputation basics",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Follow the rules for commercial email in your country and the recipient's, such as CAN-SPAM in the US and GDPR and e-privacy rules in Europe and the UK",
+       "Identify yourself honestly and include a simple way to opt out",
+       "Honour opt-outs immediately and keep a suppression list",
+       "Do not buy low-quality lists or send to people with no business relevance"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Outbound works best alongside inbound channels, as part of a wider <a href=\"/lead-generation\">lead generation</a> plan. To discuss a system for your market, <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is Apollo used for in lead generation?",
+        "a": "Apollo is a sales database used to find companies and contacts that match your ideal customer profile and to export lists for outreach."
+       },
+       {
+        "q": "What does Instantly do?",
+        "a": "Instantly is a cold email platform that manages sending from multiple mailboxes, warm-up, sequences and reply tracking."
+       },
+       {
+        "q": "Is cold email legal?",
+        "a": "It can be, depending on the country and your practices. You usually need to identify yourself, relate to the recipient's business role and offer an opt-out. Check the rules that apply to you."
+       },
+       {
+        "q": "How many emails should I send per day?",
+        "a": "Keep volume low per mailbox, especially when starting, and scale gradually while watching bounce and spam signals. Quality matters more than volume."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "Lead Generation"
+ },
+ "/post/technical-seo-audit-checklist": {
+  "path": "/post/technical-seo-audit-checklist",
+  "title": "Technical SEO Audit Checklist for Small Business | Resolvix AI",
+  "description": "A practical technical SEO audit checklist for small business websites: crawling, indexing, speed, mobile, structured data and internal links.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Technical SEO Audit Checklist for Small Business Websites",
+    "description": "A practical technical SEO audit checklist for small business websites: crawling, indexing, speed, mobile, structured data and internal links.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/technical-seo-audit-checklist"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "Technical SEO Audit Checklist for Small Business Websites",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · SEO",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "You can write great content and still lose to a competitor if search engines struggle to crawl, understand or load your site. A <strong>technical SEO audit</strong> checks the foundation. This checklist is written for small business websites and can be worked through step by step. It complements the advice in our <a href=\"/post/local-seo-basics-for-service-businesses\">local SEO basics</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "1. Crawling and indexing",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Check that robots.txt does not block important pages or resources",
+       "Submit an XML sitemap in Google Search Console and make sure it lists only indexable pages",
+       "Review the Pages report in Search Console for pages that are excluded or not indexed, and understand why",
+       "Confirm that important pages are not marked noindex by mistake"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "2. Site structure and URLs",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Keep URLs short, readable and consistent, with no unnecessary parameters",
+       "Make sure every important page is reachable within a few clicks from the home page",
+       "Use one canonical version of each page and one version of your domain, with or without www",
+       "Fix redirect chains and replace temporary redirects with permanent 301 redirects where appropriate"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "3. Page speed and Core Web Vitals",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Google measures real-user experience through Core Web Vitals: loading speed (Largest Contentful Paint), responsiveness (Interaction to Next Paint) and visual stability (Cumulative Layout Shift). Compress and correctly size images, avoid heavy scripts, use modern image formats and caching, and check results in PageSpeed Insights and Search Console.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "4. Mobile and security",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Test that pages are readable and usable on a phone without zooming",
+       "Make sure buttons and links are not too close together",
+       "Serve the whole site over HTTPS, with no mixed content warnings"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "5. On-page structure",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Give each page a unique title tag and meta description that match its topic",
+       "Use a single H1 that states the page topic, followed by logical H2 and H3 headings",
+       "Add descriptive alt text to meaningful images",
+       "Avoid duplicate or near-duplicate pages competing for the same keyword"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "6. Structured data",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Structured data in JSON-LD helps search engines understand your business, services, FAQs and articles. Add Organization or LocalBusiness data, FAQ markup only where the page has genuine questions and answers and Article markup on blog posts. Validate it with Google's Rich Results Test.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "7. Internal and external links",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Link related pages together with descriptive anchor text",
+       "Find and repair broken internal and external links",
+       "Return a proper 404 page for missing content, and redirect removed pages to the closest relevant page"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "8. Local signals",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "For local businesses, check that your name, address and phone number are identical across your site, Google Business Profile and directories, and that you have location or service pages with useful content.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "How to prioritise the findings",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Fix problems that block indexing first, then those that affect many pages, then quick wins like titles and alt text. Re-check after each batch of changes and monitor Search Console.",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Technical checks are part of our <a href=\"/lead-generation\">SEO and lead generation services</a>. If you want an expert review of your site, <a href=\"/contact#booking\">book a free strategy call</a>.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "How often should I run a technical SEO audit?",
+        "a": "A full audit once or twice a year is common, with lighter monthly checks of Search Console for new errors, especially after a redesign or migration."
+       },
+       {
+        "q": "What tools do I need for a technical SEO audit?",
+        "a": "Google Search Console and PageSpeed Insights are free and essential. Crawlers such as Screaming Frog or Sitebulb help find issues across many pages."
+       },
+       {
+        "q": "Does a technical SEO audit improve rankings by itself?",
+        "a": "It removes barriers so your content can be found and understood, but rankings also depend on content quality, relevance and links."
+       },
+       {
+        "q": "What is the difference between technical SEO and on-page SEO?",
+        "a": "Technical SEO covers how the site is crawled, indexed and delivered. On-page SEO covers the content, headings and titles of individual pages."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "SEO"
+ },
+ "/post/how-to-choose-an-ai-automation-agency": {
+  "path": "/post/how-to-choose-an-ai-automation-agency",
+  "title": "How to Choose an AI Automation Agency | Resolvix AI",
+  "description": "How to choose an AI automation agency for your small business: questions to ask, red flags, deliverables, pricing models and how to start with a pilot.",
+  "ogType": "article",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Choose an AI Automation Agency for Your Small Business",
+    "description": "How to choose an AI automation agency for your small business: questions to ask, red flags, deliverables, pricing models and how to start with a pilot.",
+    "image": "https://www.resolvix-ai.com/images/og-default.png",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "author": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "url": "https://www.resolvix-ai.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Resolvix AI",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.resolvix-ai.com/images/resolvix-ai-logo.png"
+     }
+    },
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://www.resolvix-ai.com/post/how-to-choose-an-ai-automation-agency"
+    },
+    "inLanguage": "en"
+   }
+  ],
+  "hero": null,
+  "sections": [
+   {
+    "id": null,
+    "theme": "",
+    "blocks": [
+     {
+      "t": "h",
+      "l": 1,
+      "html": "How to Choose an AI Automation Agency for Your Small Business",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "By Resolvix AI · December 7, 2026 · AI Automation",
+      "cls": "meta"
+     },
+     {
+      "t": "p",
+      "html": "AI automation can save hours and recover lost enquiries, but the market is full of agencies with similar promises. Choosing well matters more than choosing fast. Here is a practical way to evaluate an <strong>AI automation agency</strong> or consultant before you sign anything.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Start with your own problem",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Before talking to anyone, write down the problem in one or two sentences: for example, we miss calls after 5 pm and leads wait a day for a reply. A good agency will start from your problem and process, not from a list of tools.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Questions to ask",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Can you show real projects similar to mine, and explain what you built and how it is measured?",
+       "Who will do the work, and who will I speak to after launch?",
+       "Which tools will you use, and why those rather than alternatives?",
+       "Who owns the accounts, phone numbers, data and automations?",
+       "How do you test, and what happens when something breaks?",
+       "What is included in support and maintenance, and what costs extra?"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Red flags",
+      "cls": ""
+     },
+     {
+      "t": "bullets",
+      "items": [
+       "Guaranteed revenue or lead numbers before understanding your business",
+       "No discussion of consent, privacy or messaging rules",
+       "Everything built in the agency's own accounts, with no handover",
+       "Vague deliverables and no written scope",
+       "Pressure to sign a long contract before any pilot"
+      ]
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "What good deliverables look like",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "You should receive a written scope that names the channels, integrations, conversation flows and handover rules. After launch you should get access to your accounts, documentation of how the system works and a way to review conversations and results. If the AI speaks to your customers, you should approve what it is allowed to say.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Understand the pricing model",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Agencies charge in different ways: a one-time setup fee, a monthly retainer, usage fees or a mix. Whatever the model, ask what is covered by each fee and what happens if your volume grows. Be wary of prices that seem too good to be true, as well as ones that are unexplained.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Start with a pilot",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "The safest way to begin is a focused first project that solves one clear problem, such as an <a href=\"/ai-receptionist\">AI receptionist</a> for missed calls or a follow-up workflow for new leads. Agree on how success will be measured, launch, review real conversations and then expand. This reduces risk for both sides.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Check the fit",
+      "cls": ""
+     },
+     {
+      "t": "p",
+      "html": "Finally, consider whether the team explains things clearly, answers questions directly and tells you when automation is not the right answer. A good partner is comfortable saying no. You can learn more about how we work on our <a href=\"/about\">about page</a>, explore our <a href=\"/our-services\">AI automation services</a> or <a href=\"/contact#booking\">book a free strategy call</a> and judge for yourself.",
+      "cls": ""
+     },
+     {
+      "t": "h",
+      "l": 2,
+      "html": "Frequently asked questions",
+      "cls": ""
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What does an AI automation agency do?",
+        "a": "It designs and builds systems such as AI receptionists, chatbots, CRM workflows and integrations that automate repetitive customer and business tasks."
+       },
+       {
+        "q": "How much does an AI automation agency cost?",
+        "a": "It varies with the scope, channels, integrations and support. Ask for a written quote that explains setup, ongoing fees and what is included."
+       },
+       {
+        "q": "Should I hire an agency or build automations myself?",
+        "a": "Simple automations can be built in-house with tools like Zapier. Work that touches leads, customer messages and your CRM benefits from experience, because mistakes are costly."
+       },
+       {
+        "q": "How long does it take to see results?",
+        "a": "A focused project can launch within weeks, and you can start reviewing conversations and bookings right away. Results depend on your lead volume and processes."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "text": "If you want faster replies, fewer missed enquiries or less manual work, I would be happy to learn about your business and suggest a practical first step."
+  },
+  "crumb": "AI Automation"
  }
 }

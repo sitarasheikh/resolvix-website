@@ -5,6 +5,12 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
+      // Old service URLs from the previous site (removed pages) -> closest current page, so existing rankings and backlinks carry over
+      { source: '/ai-automation', destination: '/crm-automation', permanent: true },
+      { source: '/digital-marketing--seo', destination: '/lead-generation', permanent: true },
+      { source: '/ghl-developer', destination: '/crm-automation', permanent: true },
+      { source: '/ghl-tech', destination: '/crm-automation', permanent: true },
+      { source: '/marketing-consultation', destination: '/our-services', permanent: true },
       // non-www -> www (permanent). Production domain is www.resolvix-ai.com
       { source: '/:path*', has: [{ type: 'host', value: 'resolvix-ai.com' }], destination: 'https://www.resolvix-ai.com/:path*', permanent: true },
     ];

@@ -1,0 +1,2 @@
+import { requireAdmin } from '@/lib/admin-auth';
+export async function GET(){const ctx=await requireAdmin();if(ctx.response)return ctx.response;const {data,error}=await ctx.db.from('calendar_connections').select('connected_email,calendar_id,last_synced_at,watch_expires_at').eq('provider','google').maybeSingle();if(error)return Response.json({error:'Could not read calendar connection.'},{status:500});return Response.json({connection:data||null});}

@@ -11,6 +11,11 @@ const heading = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-headin
 export const metadata = {
   metadataBase: new URL(SITE.url),
   applicationName: 'Resolvix AI',
+  authors: [{ name: 'Resolvix AI', url: SITE.url }],
+  creator: 'Resolvix AI',
+  publisher: 'Resolvix AI',
+  formatDetection: { telephone: false },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
   icons: {
     icon: [{ url: '/favicon.ico', sizes: 'any' }, { url: '/images/favicon-32.png', sizes: '32x32', type: 'image/png' }, { url: '/images/favicon-16.png', sizes: '16x16', type: 'image/png' }],
     apple: '/images/apple-touch-icon.png',

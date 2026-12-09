@@ -52,11 +52,20 @@ const WHY = [
   ['calendar', 'Appointment-Focused Solutions', 'Every workflow is engineered with one clear goal: more qualified booked calls.'],
   ['sliders', 'Business-Specific Strategies', 'Tailored automation architectures built around your exact industry and customer journey.'],
 ];
-const FAQ = [
+export const FAQ = [
   ['How does Resolvix AI help generate and convert more leads?', 'Resolvix AI connects lead generation, CRM capture, AI qualification, nurturing and appointment booking into one automated system, so more inquiries get a fast response and more qualified prospects end up as booked appointments.'],
   ['How does missed and old lead recovery work?', 'Automated recovery workflows reconnect with old inquiries, unresponsive prospects, missed calls (with instant SMS text-back) and leads who never booked. A personalized check-in goes out by SMS, WhatsApp or email, an AI agent confirms interest, and interested prospects book directly on your calendar.'],
   ['Which CRMs and platforms do you integrate with?', 'GoHighLevel, HubSpot, Salesforce, Pipedrive, ActiveCampaign, Zoho CRM, Zapier, Make, Twilio, Calendly, the WhatsApp Business API, and custom APIs through REST and webhooks.'],
+  ['What is an AI receptionist and how does it work?', 'An AI receptionist answers calls and messages for your business, replies instantly, asks qualifying questions and books appointments on your calendar. It works around the clock and hands over to your team when a person is needed. Learn more about our <a href="/ai-receptionist">AI receptionist</a>.'],
+  ['Can an AI employee for my business answer calls, WhatsApp and Instagram messages?', 'Yes. We connect voice, WhatsApp, Instagram, Facebook Messenger, SMS and web chat to one AI agent that follows your rules and passes complex requests to your team, within each platform\'s messaging policies.'],
+  ['How much does AI automation cost?', 'Pricing depends on the channels, volume and integrations you need, so we scope your project on a free strategy call and give a clear quote with no hidden fees.'],
   ['How long does it take to launch my automation system?', 'A typical deployment takes about two weeks: custom blueprint setup, multichannel workflow stress-testing and staff onboarding.'],
+];
+const INDUSTRY_CARDS = [
+  ['pin', 'Real Estate AI Automation', 'Capture property leads, qualify buyers and book viewings automatically.', '/real-estate-ai-automation'],
+  ['dental', 'AI Receptionist for Dental Clinics', 'Answer patient enquiries, book appointments and cut missed calls.', '/dental-clinics'],
+  ['home', 'Home Service Businesses', 'Missed call text back, quote follow-up and automatic job booking.', '/home-services'],
+  ['dumbbell', 'Gym Lead Automation', 'Book free trials and follow up every membership enquiry.', '/gyms-and-fitness'],
 ];
 const TRUST = [
   ['shield', 'Zero Downtime Guarantee', '99.9% uptime SLA with active monitoring, continuous failover routing, and instant automated alert protocols.', 'clock', '99.9% Uptime SLA'],
@@ -82,8 +91,8 @@ export default function HomePage() {
         <div className="container hero__grid">
           <div className="hero-in">
             <span className="pill">AI Solutions, Marketing &amp; Automation</span>
-            <h1>Turn More Leads Into Booked Appointments With <span className="gt">Intelligent Automation</span></h1>
-            <p className="hero__text">From generating new leads to recovering missed opportunities, nurturing old prospects and booking appointments, Resolvix AI helps businesses build a smarter, automated customer acquisition system.</p>
+            <h1>AI Automation Agency That Turns More Leads Into <span className="gt">Booked Appointments</span></h1>
+            <p className="hero__text">From generating new leads to recovering missed opportunities, nurturing old prospects and booking appointments, Resolvix AI, an AI automation agency, helps businesses build a smarter customer acquisition system with an AI receptionist, automated follow-up and CRM workflows.</p>
             <div className="btn-row">
               <Link className="btn btn-grad btn-lg" href="/contact#booking">Book a Free Strategy Call <Icon name="arrow" /></Link>
               <Link className="btn btn-ghost btn-lg" href="/our-services">Explore Our Solutions</Link>
@@ -177,7 +186,7 @@ export default function HomePage() {
       {/* 7. SPECIALIZED FOCUS */}
       <section className="section">
         <div className="container">
-          <Head pill="Specialized Focus" sub="One unified, intelligent system designed to capture, qualify, nurture, and convert inquiries into booked appointments on 100% autopilot.">Autonomous <span className="gt">Structured Lead Conversion System</span></Head>
+          <Head pill="Specialized Focus" sub="One unified, intelligent system designed to capture, qualify, nurture, and convert inquiries into booked appointments on 100% autopilot.">An AI Employee for Business That <span className="gt">Converts Leads 24/7</span></Head>
           <div className="grid grid--4">
             {FOCUS.map(([ic, t, d, ic2, foot], i) => <Reveal key={t} delay={i * 0.08} className="rvcard"><article className="card"><span className="card__ico"><Icon name={ic} /></span><h3>{t}</h3><p>{d}</p><p style={{ borderTop: '1px solid var(--line)', paddingTop: '.8rem', marginTop: '1rem', color: 'var(--blue)', fontWeight: 800, fontSize: '.78rem', display: 'flex', gap: '.5rem', alignItems: 'center' }}><span style={{ width: 16, height: 16 }}><Icon name={ic2} /></span>{foot}</p></article></Reveal>)}
           </div>
@@ -191,7 +200,7 @@ export default function HomePage() {
       {/* 8. METHODOLOGY */}
       <section className="section section--tint">
         <div className="container">
-          <Head pill="Our Methodology" sub="A structured, transparent approach to building your automated lead conversion system.">How <span className="gt">Structured Lead Conversion System</span></Head>
+          <Head pill="Our Methodology" sub="A structured, transparent approach to building your automated lead conversion system.">How Our <span className="gt">AI Automation Process Works</span></Head>
           <div className="grid grid--4">
             {METHOD.map(([n, t, d], i) => <Reveal key={t} delay={i * 0.08} className="rvcard"><article className="card"><span className="card__num">{n}</span><h3>{t}</h3><p>{d}</p></article></Reveal>)}
           </div>
@@ -216,6 +225,16 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* INDUSTRIES */}
+      <section className="section section--tint">
+        <div className="container">
+          <Head pill="Industries We Serve" sub="Purpose-built AI receptionist and lead follow-up systems for businesses that run on enquiries and appointments.">AI Automation for <span className="gt">Appointment-Based Businesses</span></Head>
+          <div className="grid grid--4">
+            {INDUSTRY_CARDS.map(([ic, t, d, href], i) => <Reveal key={t} delay={i * 0.08} className="rvcard"><article className="card"><span className="card__ico"><Icon name={ic} /></span><h3><Link href={href}>{t}</Link></h3><p>{d}</p></article></Reveal>)}
+          </div>
+        </div>
+      </section>
+
       {/* 11. FAQ */}
       <section className="section">
         <div className="container">
@@ -224,7 +243,7 @@ export default function HomePage() {
             {FAQ.map(([q, a], i) => (
               <Reveal as="details" key={q} delay={i * 0.06}>
                 <summary>{q}<Icon name="chevron" /></summary>
-                <div className="ans">{a}</div>
+                <div className="ans" dangerouslySetInnerHTML={{ __html: a }} />
               </Reveal>
             ))}
           </div>
